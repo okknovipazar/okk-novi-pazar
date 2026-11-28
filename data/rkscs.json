@@ -4,6 +4,16 @@
   "tabela": [
     {
       "pozicija": 1,
+      "tim": "Požarevac",
+      "odigrano": 8,
+      "pobede": 7,
+      "porazi": 1,
+      "kosevi": "644 : 546",
+      "razlika": 98,
+      "bodovi": 15
+    },
+    {
+      "pozicija": 2,
       "tim": "Železničar",
       "odigrano": 7,
       "pobede": 7,
@@ -11,16 +21,6 @@
       "kosevi": "674 : 534",
       "razlika": 140,
       "bodovi": 14
-    },
-    {
-      "pozicija": 2,
-      "tim": "Požarevac",
-      "odigrano": 7,
-      "pobede": 6,
-      "porazi": 1,
-      "kosevi": "565 : 492",
-      "razlika": 73,
-      "bodovi": 13
     },
     {
       "pozicija": 3,
@@ -85,12 +85,12 @@
     {
       "pozicija": 9,
       "tim": "Paraćin",
-      "odigrano": 7,
+      "odigrano": 8,
       "pobede": 3,
-      "porazi": 4,
-      "kosevi": "559 : 541",
-      "razlika": 18,
-      "bodovi": 10
+      "porazi": 5,
+      "kosevi": "613 : 620",
+      "razlika": -7,
+      "bodovi": 11
     },
     {
       "pozicija": 10,
@@ -143,5 +143,5 @@
       "bodovi": 7
     }
   ],
-  "azurirano": "2026-11-26T22:16:37.906065+00:00"
+  "azurirano": "2026-11-28T16:49:53.966479+00:00"
 }
