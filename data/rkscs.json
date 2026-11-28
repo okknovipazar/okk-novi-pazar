@@ -25,12 +25,12 @@
     {
       "pozicija": 3,
       "tim": "Svilajnac",
-      "odigrano": 7,
+      "odigrano": 8,
       "pobede": 6,
-      "porazi": 1,
-      "kosevi": "522 : 503",
-      "razlika": 19,
-      "bodovi": 13
+      "porazi": 2,
+      "kosevi": "597 : 582",
+      "razlika": 15,
+      "bodovi": 14
     },
     {
       "pozicija": 4,
@@ -45,15 +45,25 @@
     {
       "pozicija": 5,
       "tim": "Šabac",
-      "odigrano": 7,
-      "pobede": 4,
+      "odigrano": 8,
+      "pobede": 5,
       "porazi": 3,
-      "kosevi": "584 : 565",
-      "razlika": 19,
-      "bodovi": 11
+      "kosevi": "663 : 640",
+      "razlika": 23,
+      "bodovi": 13
     },
     {
       "pozicija": 6,
+      "tim": "Zekas 75",
+      "odigrano": 7,
+      "pobede": 4,
+      "porazi": 3,
+      "kosevi": "590 : 545",
+      "razlika": 45,
+      "bodovi": 11
+    },
+    {
+      "pozicija": 7,
       "tim": "Novi Pazar",
       "odigrano": 7,
       "pobede": 4,
@@ -63,23 +73,13 @@
       "bodovi": 11
     },
     {
-      "pozicija": 7,
+      "pozicija": 8,
       "tim": "Miks",
       "odigrano": 7,
       "pobede": 4,
       "porazi": 3,
       "kosevi": "538 : 567",
       "razlika": -29,
-      "bodovi": 11
-    },
-    {
-      "pozicija": 8,
-      "tim": "Zekas 75",
-      "odigrano": 7,
-      "pobede": 4,
-      "porazi": 3,
-      "kosevi": "590 : 545",
-      "razlika": 45,
       "bodovi": 11
     },
     {
@@ -104,6 +104,16 @@
     },
     {
       "pozicija": 11,
+      "tim": "Plana",
+      "odigrano": 8,
+      "pobede": 2,
+      "porazi": 6,
+      "kosevi": "604 : 622",
+      "razlika": -18,
+      "bodovi": 10
+    },
+    {
+      "pozicija": 12,
       "tim": "Babajić",
       "odigrano": 8,
       "pobede": 2,
@@ -113,7 +123,7 @@
       "bodovi": 10
     },
     {
-      "pozicija": 12,
+      "pozicija": 13,
       "tim": "Polet",
       "odigrano": 7,
       "pobede": 1,
@@ -123,25 +133,15 @@
       "bodovi": 8
     },
     {
-      "pozicija": 13,
-      "tim": "Plana",
-      "odigrano": 7,
-      "pobede": 1,
-      "porazi": 6,
-      "kosevi": "526 : 570",
-      "razlika": -44,
-      "bodovi": 8
-    },
-    {
       "pozicija": 14,
       "tim": "Napredak Junior",
-      "odigrano": 7,
+      "odigrano": 8,
       "pobede": 0,
-      "porazi": 7,
-      "kosevi": "488 : 581",
-      "razlika": -93,
-      "bodovi": 7
+      "porazi": 8,
+      "kosevi": "540 : 659",
+      "razlika": -119,
+      "bodovi": 8
     }
   ],
-  "azurirano": "2026-11-28T16:49:53.966479+00:00"
+  "azurirano": "2026-11-28T22:44:56.665841+00:00"
 }
