@@ -104,7 +104,30 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const link = document.createElement("a");
   link.href = "uzivo.html?v=2";
-  link.textContent = "▶ PRENOSI I SNIMCI";
+  link.textContent = "▶ GLEDAJ PRENOS UŽIVO";
+  link.setAttribute("aria-label", "Gledaj prenos utakmice");
+  async function updateMatchVideo() {
+    try {
+      const response = await fetch("data/last-video.json", {cache:"no-store"});
+      if (!response.ok) return;
+      const video = await response.json();
+      const title = String(video.title || "").toLowerCase();
+      const teams = [...card.querySelectorAll(".team-name")].map(el => el.textContent.trim().toLowerCase());
+      const date = card.querySelector(".match-details .date")?.textContent.trim();
+      const matchDate = date?.match(/^(\d{2})\.(\d{2})\.(\d{4})\.?$/);
+      if (!matchDate || video.date !== matchDate[3]+"-"+matchDate[2]+"-"+matchDate[1] || teams.length !== 2 || !teams.every(team => title.replace(/\s+/g," ").includes(team.replace(/\s+/g," ")))) return;
+      const url = new URL(video.youtube_url);
+      const id = url.searchParams.get("v");
+      if (url.hostname !== "www.youtube.com" || url.pathname !== "/watch" || !/^[A-Za-z0-9_-]{11}$/.test(id || "")) return;
+      link.href = url.href;
+      const age = Date.now() - Date.parse(video.live_verified_at || "");
+      const live = video.is_live === true && age >= -60000 && age < 45*60*1000;
+      link.textContent = live ? "🔴 GLEDAJ UŽIVO" : "▶ GLEDAJ PRENOS";
+      link.style.background = live ? "#c91c32" : "#295ce7";
+    } catch (_) {}
+  }
+  window.setTimeout(updateMatchVideo, 1000);
+  window.setInterval(updateMatchVideo, 30000);
   link.style.cssText =
     "display:block;padding:17px;background:#295ce7;" +
     "color:white;text-align:center;text-decoration:none;" +
