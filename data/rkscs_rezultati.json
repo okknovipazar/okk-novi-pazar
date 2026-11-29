@@ -538,9 +538,9 @@
       "vreme": "18:00",
       "domacin": "Miks",
       "gost": "Zekas 75",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 80,
+      "poeni_gost": 85,
+      "status": "zavrsena"
     },
     {
       "kolo": 8,
@@ -548,9 +548,9 @@
       "vreme": "18:00",
       "domacin": "Novi Pazar",
       "gost": "Smederevo 1953",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 95,
+      "poeni_gost": 78,
+      "status": "zavrsena"
     },
     {
       "kolo": 8,
@@ -558,9 +558,9 @@
       "vreme": "19:30",
       "domacin": "Polet",
       "gost": "Železničar",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 76,
+      "poeni_gost": 61,
+      "status": "zavrsena"
     },
     {
       "kolo": 9,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-11-28T21:15:26.888610+00:00"
+  "azurirano": "2026-11-29T20:50:04.241534+00:00"
 }
