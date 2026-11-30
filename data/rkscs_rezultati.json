@@ -586,16 +586,6 @@
       "kolo": 9,
       "datum": "2026-12-02",
       "vreme": "19:00",
-      "domacin": "Smederevo 1953",
-      "gost": "Polet",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
-    },
-    {
-      "kolo": 9,
-      "datum": "2026-12-02",
-      "vreme": "19:00",
       "domacin": "Zekas 75",
       "gost": "Novi Pazar",
       "poeni_domacin": null,
@@ -608,6 +598,16 @@
       "vreme": "19:00",
       "domacin": "Babajić",
       "gost": "Plana",
+      "poeni_domacin": null,
+      "poeni_gost": null,
+      "status": "zakazana"
+    },
+    {
+      "kolo": 9,
+      "datum": "2026-12-02",
+      "vreme": "20:00",
+      "domacin": "Smederevo 1953",
+      "gost": "Polet",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
@@ -685,7 +685,7 @@
     {
       "kolo": 10,
       "datum": "2026-12-06",
-      "vreme": "18:00",
+      "vreme": "19:00",
       "domacin": "Miks",
       "gost": "Babajić",
       "poeni_domacin": null,
@@ -694,8 +694,8 @@
     },
     {
       "kolo": 10,
-      "datum": "2026-12-06",
-      "vreme": "18:00",
+      "datum": "2026-12-07",
+      "vreme": "19:30",
       "domacin": "Novi Pazar",
       "gost": "Napredak Junior",
       "poeni_domacin": null,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-11-29T20:50:04.241534+00:00"
+  "azurirano": "2026-11-30T14:18:57.832048+00:00"
 }
