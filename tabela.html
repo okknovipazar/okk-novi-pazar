@@ -141,10 +141,13 @@ mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
 document.getElementById('year').textContent=new Date().getFullYear();
 
 
+let tableBusy=false, tableLoaded=false;
 async function ucitajTabelu(){
+  if(tableBusy)return;
+  tableBusy=true;
   const tbody=document.getElementById('tabela');
   try{
-    const response=await fetch('./data/rkscs.json',{cache:'no-store'});
+    const response=await fetch('./data/rkscs.json?refresh='+Date.now(),{cache:'no-store'});
     if(!response.ok)throw new Error('Fajl nije dostupan');
     const data=await response.json();
     if(!Array.isArray(data.tabela)||!data.tabela.length)throw new Error('Prazna tabela');
@@ -171,17 +174,21 @@ async function ucitajTabelu(){
         document.getElementById('summary').hidden=false;
       }
     }
+    tableLoaded=true;
     const date=new Date(data.azurirano);
     document.getElementById('azurirano').textContent=Number.isNaN(date.getTime())?'Datum poslednjeg ažuriranja nije dostupan':'Poslednje ažuriranje: '+date.toLocaleString('sr-RS',{timeZone:'Europe/Belgrade'});
   }catch(err){
+    if(tableLoaded){document.getElementById('azurirano').textContent='Osvežavanje nije uspelo — prikazani poslednji dostupni podaci';return;}
     tbody.replaceChildren();
     const tr=document.createElement('tr');const td=document.createElement('td');
     td.colSpan=8;td.className='loading';td.textContent='Tabela trenutno nije dostupna. Pokušajte ponovo kasnije.';
     tr.appendChild(td);tbody.appendChild(tr);
     document.getElementById('azurirano').textContent='Osvežavanje nije uspelo';
-  }
+  }finally{tableBusy=false;}
 }
 ucitajTabelu();
+setInterval(ucitajTabelu,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)ucitajTabelu();});
 </script>
 </body>
 </html>
