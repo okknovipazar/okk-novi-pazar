@@ -39,7 +39,7 @@
   }).format(new Date()).replaceAll('/', '-');
 
   async function readJSON(path) {
-    const response = await fetch(path, { cache: 'no-store' });
+    const response = await fetch(path + '?refresh=' + Date.now(), { cache: 'no-store' });
     if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
     return response.json();
   }
@@ -98,6 +98,7 @@
     if (!card) return;
     if (!match) {
       card.hidden = true;
+      if (clockInterval) clearInterval(clockInterval);
       return;
     }
     card.hidden = false;
@@ -182,7 +183,8 @@
     link.textContent = 'SVA KOLA I REZULTATI ↗';
     link.className = 'arrow-link';
     link.style.cssText = 'display:inline-block;margin-top:18px';
-    list.after(link);
+    link.id = 'rkscs-all-results';
+    if (!$('#rkscs-all-results')) list.after(link);
   }
 
   function renderPosition(standings) {
@@ -216,7 +218,11 @@
     });
   }
 
+  let refreshing = false;
+  let previous = '';
   async function initialize() {
+    if (refreshing) return;
+    refreshing = true;
     try {
       const [results, standings, manual] = await Promise.all([
         readJSON('data/rkscs_rezultati.json'),
@@ -229,6 +235,8 @@
       const matches = results.utakmice.filter(g => club(g.domacin) || club(g.gost));
       if (!matches.length) throw new Error('Nema utakmica kluba');
       await waitForLegacyMatches();
+      const signature = JSON.stringify([results, standings, manual, serbianToday()]);
+      if (signature === previous) return;
       const finished = matches.filter(g => g.status === 'zavrsena' &&
         Number.isFinite(g.poeni_domacin) && Number.isFinite(g.poeni_gost)).sort(matchSort);
       const future = matches.filter(g => g.status !== 'zavrsena' && g.datum >= serbianToday()).sort(matchSort);
@@ -239,12 +247,16 @@
       renderHero(upcoming, correspondingManual(upcoming || {}, manual));
       renderMiniSchedule(matches, manual);
       renderPosition(standings);
+      previous = signature;
+      window.okkOfficialMatches = true;
       console.info('OKK Novi Pazar: automatski podaci RKSCS učitani.');
     } catch (error) {
       console.warn('RKSCS nije dostupan; zadržani su postojeći podaci na naslovnoj.', error);
-    }
+    } finally { refreshing = false; }
   }
 
+  window.setInterval(initialize, 60000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) initialize(); });
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initialize, { once: true });
   } else {
