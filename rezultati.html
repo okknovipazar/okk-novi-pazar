@@ -129,18 +129,23 @@ mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
 document.getElementById('year').textContent=new Date().getFullYear();
 
 
+let resultsBusy=false, resultsLoaded=false, activeDraw=null, activeRounds=[];
 async function pokreni(){
+  if(resultsBusy)return;
+  resultsBusy=true;
   const prikaz=document.getElementById('utakmice');
   const izbor=document.getElementById('kolo');
   const prev=document.getElementById('prev');
   const next=document.getElementById('next');
   try{
-    const response=await fetch('./data/rkscs_rezultati.json',{cache:'no-store'});
+    const response=await fetch('./data/rkscs_rezultati.json?refresh='+Date.now(),{cache:'no-store'});
     if(!response.ok)throw new Error('Podaci nisu dostupni');
     const data=await response.json();
     const games=data.utakmice;
     if(!Array.isArray(games)||!games.length)throw new Error('Prazan raspored');
     const rounds=[...new Set(games.map(g=>Number(g.kolo)))].sort((a,b)=>a-b);
+    const oldSelection=Number(izbor.value);
+    izbor.replaceChildren();
     rounds.forEach(n=>{const option=document.createElement('option');option.value=n;option.textContent=n+'. KOLO';izbor.appendChild(option);});
     function draw(n){
       prikaz.replaceChildren();
@@ -163,19 +168,26 @@ async function pokreni(){
       prev.disabled=n<=rounds[0];next.disabled=n>=rounds[rounds.length-1];
     }
     const firstUpcoming=games.find(g=>g.status!=='zavrsena');
-    izbor.value=firstUpcoming?firstUpcoming.kolo:rounds[rounds.length-1];
+    izbor.value=resultsLoaded && rounds.includes(oldSelection)?oldSelection:(firstUpcoming?firstUpcoming.kolo:rounds[rounds.length-1]);
     draw(Number(izbor.value));
-    izbor.addEventListener('change',()=>draw(Number(izbor.value)));
-    prev.addEventListener('click',()=>{const i=rounds.indexOf(Number(izbor.value));if(i>0){izbor.value=rounds[i-1];draw(Number(izbor.value));}});
-    next.addEventListener('click',()=>{const i=rounds.indexOf(Number(izbor.value));if(i<rounds.length-1){izbor.value=rounds[i+1];draw(Number(izbor.value));}});
+    activeDraw=draw; activeRounds=rounds;
+    if(!resultsLoaded){
+      izbor.addEventListener('change',()=>activeDraw(Number(izbor.value)));
+      prev.addEventListener('click',()=>{const i=activeRounds.indexOf(Number(izbor.value));if(i>0){izbor.value=activeRounds[i-1];activeDraw(Number(izbor.value));}});
+      next.addEventListener('click',()=>{const i=activeRounds.indexOf(Number(izbor.value));if(i<activeRounds.length-1){izbor.value=activeRounds[i+1];activeDraw(Number(izbor.value));}});
+    }
+    resultsLoaded=true;
     const updated=new Date(data.azurirano);
     document.getElementById('azurirano').textContent=Number.isNaN(updated.getTime())?'Datum ažuriranja nije dostupan':'Poslednje ažuriranje: '+updated.toLocaleString('sr-RS',{timeZone:'Europe/Belgrade'});
   }catch(err){
+    if(resultsLoaded){document.getElementById('azurirano').textContent='Osvežavanje nije uspelo — prikazani poslednji dostupni podaci';return;}
     prikaz.replaceChildren();const p=document.createElement('div');p.className='panel loading';p.textContent='Rezultati trenutno nisu dostupni. Pokušajte ponovo kasnije.';prikaz.appendChild(p);
     document.getElementById('azurirano').textContent='Osvežavanje nije uspelo';
-  }
+  }finally{resultsBusy=false;}
 }
 pokreni();
+setInterval(pokreni,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)pokreni();});
 </script>
 </body>
 </html>
