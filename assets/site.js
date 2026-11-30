@@ -117,7 +117,7 @@ if (s.startsWith('assets/') || s.startsWith('media/')) return s;
     put('.hero-p', settings.hero_subtitle);
     put('.history-copy', settings.about_text);
     put('.partner-inner p', settings.partner_text);
-    put('.stats-grid .stat:nth-child(2) strong', settings.season_record);
+    if (!window.okkOfficialMatches) put('.stats-grid .stat:nth-child(2) strong', settings.season_record);
     const coach = $('.coach-panel');
     if (coach) {
       const coachName = settings.coach_name || 'Mirsad Korać';
@@ -321,7 +321,7 @@ share.addEventListener('click', async () => {
   Promise.allSettled(['settings','players','matches','news'].map(getJSON)).then(results => {
     if (results[0].status === 'fulfilled') renderSettings(results[0].value);
     if (results[1].status === 'fulfilled') renderPlayers(results[1].value);
-    if (results[2].status === 'fulfilled') renderMatches(results[2].value);
+    if (results[2].status === 'fulfilled' && !window.okkOfficialMatches) renderMatches(results[2].value);
     if (results[3].status === 'fulfilled') renderNews(results[3].value);
     if (results.some(res => res.status === 'rejected')) {
       console.warn('Neki podaci nisu učitani. Proverite data/*.json i objavu na Netlify.');
