@@ -578,9 +578,9 @@
       "vreme": "18:30",
       "domacin": "Železničar",
       "gost": "Šabac",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 93,
+      "poeni_gost": 80,
+      "status": "zavrsena"
     },
     {
       "kolo": 9,
@@ -588,9 +588,9 @@
       "vreme": "19:00",
       "domacin": "Babajić",
       "gost": "Plana",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 71,
+      "poeni_gost": 72,
+      "status": "zavrsena"
     },
     {
       "kolo": 9,
@@ -598,9 +598,9 @@
       "vreme": "19:30",
       "domacin": "Zekas 75",
       "gost": "Novi Pazar",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 93,
+      "poeni_gost": 85,
+      "status": "zavrsena"
     },
     {
       "kolo": 9,
@@ -608,9 +608,9 @@
       "vreme": "20:00",
       "domacin": "Smederevo 1953",
       "gost": "Polet",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 89,
+      "poeni_gost": 93,
+      "status": "zavrsena"
     },
     {
       "kolo": 9,
@@ -618,9 +618,9 @@
       "vreme": "20:00",
       "domacin": "Napredak Junior",
       "gost": "Miks",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 63,
+      "poeni_gost": 72,
+      "status": "zavrsena"
     },
     {
       "kolo": 9,
@@ -628,19 +628,9 @@
       "vreme": "20:30",
       "domacin": "Svilajnac",
       "gost": "Požarevac",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
-    },
-    {
-      "kolo": 10,
-      "datum": "2026-12-05",
-      "vreme": "17:00",
-      "domacin": "Polet",
-      "gost": "Zekas 75",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 78,
+      "poeni_gost": 72,
+      "status": "zavrsena"
     },
     {
       "kolo": 10,
@@ -678,6 +668,16 @@
       "vreme": "19:00",
       "domacin": "Paraćin",
       "gost": "Svilajnac",
+      "poeni_domacin": null,
+      "poeni_gost": null,
+      "status": "zakazana"
+    },
+    {
+      "kolo": 10,
+      "datum": "2026-12-06",
+      "vreme": "14:30",
+      "domacin": "Polet",
+      "gost": "Zekas 75",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-02T00:14:40.770833+00:00"
+  "azurirano": "2026-12-02T21:58:54.415793+00:00"
 }
