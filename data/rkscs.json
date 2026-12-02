@@ -35,12 +35,12 @@
     {
       "pozicija": 4,
       "tim": "Prva Petoletka",
-      "odigrano": 8,
+      "odigrano": 9,
       "pobede": 5,
-      "porazi": 3,
-      "kosevi": "679 : 651",
-      "razlika": 28,
-      "bodovi": 13
+      "porazi": 4,
+      "kosevi": "763 : 747",
+      "razlika": 16,
+      "bodovi": 14
     },
     {
       "pozicija": 5,
@@ -74,6 +74,16 @@
     },
     {
       "pozicija": 8,
+      "tim": "Paraćin",
+      "odigrano": 9,
+      "pobede": 4,
+      "porazi": 5,
+      "kosevi": "709 : 704",
+      "razlika": 5,
+      "bodovi": 13
+    },
+    {
+      "pozicija": 9,
       "tim": "Miks",
       "odigrano": 8,
       "pobede": 4,
@@ -81,16 +91,6 @@
       "kosevi": "618 : 652",
       "razlika": -34,
       "bodovi": 12
-    },
-    {
-      "pozicija": 9,
-      "tim": "Paraćin",
-      "odigrano": 8,
-      "pobede": 3,
-      "porazi": 5,
-      "kosevi": "613 : 620",
-      "razlika": -7,
-      "bodovi": 11
     },
     {
       "pozicija": 10,
@@ -143,5 +143,5 @@
       "bodovi": 8
     }
   ],
-  "azurirano": "2026-11-29T21:43:06.304045+00:00"
+  "azurirano": "2026-12-02T04:21:25.404533+00:00"
 }
