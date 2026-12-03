@@ -42,6 +42,23 @@ if (s.startsWith('assets/') || s.startsWith('media/')) return s;
     put('#modal-category', category);
     put('#modal-title', title);
     put('#modal-body', body || '');
+    const articleBody = byId('modal-body');
+    const heading = 'Novi Pazar nije jedini – javne kritike suđenja Varagića postoje godinama';
+    if (articleBody && String(title).startsWith('OSAM SLOBODNIH BACANJA') && String(body).includes(heading)) {
+      const at = body.indexOf(heading) + heading.length;
+      const before = document.createTextNode(body.slice(0, at) + '\n\n');
+      const figure = make('span');
+      figure.style.cssText = 'float:right;width:160px;max-width:40%;margin:0 0 14px 18px;display:block;text-align:center;white-space:normal;';
+      const portrait = make('img');
+      portrait.src = safeUrl('/media/file-00000000f2988210981c36f571368028.png');
+      portrait.alt = 'Digitalno obrađen portret u sudijskoj uniformi';
+      portrait.style.cssText = 'display:block;width:100%;height:auto;border-radius:5px;';
+      portrait.loading = 'lazy';
+      const caption = make('span', '', 'Digitalno obrađena fotografija (AI)');
+      caption.style.cssText = 'display:block;font-size:11px;line-height:1.3;color:#667085;margin-top:5px;';
+      figure.append(portrait, caption);
+      articleBody.replaceChildren(before, figure, document.createTextNode(body.slice(at).trimStart()));
+    }
     const src = safeUrl(image);
     if (src) {
       modalImage.src = src;
