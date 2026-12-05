@@ -638,9 +638,9 @@
       "vreme": "18:00",
       "domacin": "Požarevac",
       "gost": "Železničar",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 99,
+      "poeni_gost": 94,
+      "status": "zavrsena"
     },
     {
       "kolo": 10,
@@ -648,9 +648,9 @@
       "vreme": "19:00",
       "domacin": "Prva Petoletka",
       "gost": "Plana",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 98,
+      "poeni_gost": 67,
+      "status": "zavrsena"
     },
     {
       "kolo": 10,
@@ -658,9 +658,9 @@
       "vreme": "19:00",
       "domacin": "Šabac",
       "gost": "Smederevo 1953",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 73,
+      "poeni_gost": 64,
+      "status": "zavrsena"
     },
     {
       "kolo": 10,
@@ -668,9 +668,9 @@
       "vreme": "19:00",
       "domacin": "Paraćin",
       "gost": "Svilajnac",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 72,
+      "poeni_gost": 66,
+      "status": "zavrsena"
     },
     {
       "kolo": 10,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-02T21:58:54.415793+00:00"
+  "azurirano": "2026-12-05T20:50:56.190780+00:00"
 }
