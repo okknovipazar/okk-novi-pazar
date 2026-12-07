@@ -704,8 +704,28 @@
     },
     {
       "kolo": 11,
-      "datum": "2026-12-12",
-      "vreme": "00:00",
+      "datum": "2026-12-11",
+      "vreme": "18:30",
+      "domacin": "Železničar",
+      "gost": "Paraćin",
+      "poeni_domacin": null,
+      "poeni_gost": null,
+      "status": "zakazana"
+    },
+    {
+      "kolo": 11,
+      "datum": "2026-12-11",
+      "vreme": "19:30",
+      "domacin": "Zekas 75",
+      "gost": "Šabac",
+      "poeni_domacin": null,
+      "poeni_gost": null,
+      "status": "zakazana"
+    },
+    {
+      "kolo": 11,
+      "datum": "2026-12-11",
+      "vreme": "20:00",
       "domacin": "Svilajnac",
       "gost": "Prva Petoletka",
       "poeni_domacin": null,
@@ -715,17 +735,7 @@
     {
       "kolo": 11,
       "datum": "2026-12-12",
-      "vreme": "00:00",
-      "domacin": "Železničar",
-      "gost": "Paraćin",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
-    },
-    {
-      "kolo": 11,
-      "datum": "2026-12-12",
-      "vreme": "00:00",
+      "vreme": "16:00",
       "domacin": "Smederevo 1953",
       "gost": "Požarevac",
       "poeni_domacin": null,
@@ -735,17 +745,7 @@
     {
       "kolo": 11,
       "datum": "2026-12-12",
-      "vreme": "00:00",
-      "domacin": "Zekas 75",
-      "gost": "Šabac",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
-    },
-    {
-      "kolo": 11,
-      "datum": "2026-12-12",
-      "vreme": "00:00",
+      "vreme": "16:00",
       "domacin": "Napredak Junior",
       "gost": "Polet",
       "poeni_domacin": null,
@@ -755,19 +755,19 @@
     {
       "kolo": 11,
       "datum": "2026-12-12",
-      "vreme": "00:00",
-      "domacin": "Babajić",
-      "gost": "Novi Pazar",
+      "vreme": "19:00",
+      "domacin": "Plana",
+      "gost": "Miks",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
     },
     {
       "kolo": 11,
-      "datum": "2026-12-12",
-      "vreme": "00:00",
-      "domacin": "Plana",
-      "gost": "Miks",
+      "datum": "2026-12-13",
+      "vreme": "16:00",
+      "domacin": "Babajić",
+      "gost": "Novi Pazar",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-06T20:52:20.174451+00:00"
+  "azurirano": "2026-12-07T14:06:40.674085+00:00"
 }
