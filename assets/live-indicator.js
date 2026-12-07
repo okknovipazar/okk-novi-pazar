@@ -20,10 +20,15 @@
         font:800 12px/1.25 Arial,sans-serif;letter-spacing:.08em;
         margin-bottom:12px;box-shadow:0 6px 20px #c91c323b; }
       .okk-live-indicator[hidden] { display:none !important; }
-      .okk-live-indicator .okk-live-dot { width:9px;height:9px;border-radius:50%;
-        background:#fff;box-shadow:0 0 0 4px #ffffff35;
-        animation:okk-live-pulse 1.5s infinite; }
-      @keyframes okk-live-pulse { 50% { opacity:.35;transform:scale(.78); } }
+      .okk-live-indicator { background:#fff;color:#b91c2d;border:1px solid #f5b5bd;gap:12px; }
+      .okk-live-indicator .okk-live-dot { position:relative;display:inline-block;flex:0 0 28px;width:28px;height:28px;
+        background:radial-gradient(circle,#e11d38 0 4px,transparent 4.5px); }
+      .okk-live-dot::before,.okk-live-dot::after { content:'';position:absolute;inset:5px;
+        border:2px solid transparent;border-left-color:#e11d38;border-right-color:#e11d38;
+        border-radius:50%;animation:okk-live-pulse 1.6s ease-out infinite; }
+      .okk-live-dot::after { animation-delay:-.8s; }
+      @keyframes okk-live-pulse { 0% { transform:scale(.65);opacity:1; } 100% { transform:scale(1.5);opacity:0; } }
+      @media(prefers-reduced-motion:reduce) { .okk-live-dot::before,.okk-live-dot::after { animation:none;opacity:1; } .okk-live-dot::after { transform:scale(1.45); } }
     `;
     document.head.appendChild(style);
     const badge = document.createElement('div');
