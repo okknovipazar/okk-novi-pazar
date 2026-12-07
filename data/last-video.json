@@ -10,5 +10,7 @@
   "source": "DIGITAL Score TV",
   "embeddable": true,
   "manual_video_id": "eTeR3Ml6Ops",
-  "manual_until": "2026-11-16T00:00:00+01:00"
+  "manual_until": "2026-11-16T00:00:00+01:00",
+  "scheduled_start": "2026-12-07T19:30:00+01:00",
+  "scheduled_video_id": "shzgkMwQzjc"
 }
