@@ -96,11 +96,11 @@ document.addEventListener("DOMContentLoaded", () => {
   if (!card) return;
 
   const link = document.createElement("a");
-  link.href = "uzivo.html?v=2";
-  link.textContent = "▶ GLEDAJ PRENOS UŽIVO";
+  link.href = "uzivo.html?v=3";
+  link.textContent = "▶ GLEDAJ PRENOS";
   link.setAttribute("aria-label", "Gledaj prenos utakmice");
   async function updateMatchVideo() {
-    link.href = 'uzivo.html?v=2';
+    link.href = 'uzivo.html?v=3';
     link.textContent = '▶ GLEDAJ PRENOS';
     link.style.background = '#295ce7';
     try {
@@ -115,7 +115,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const url = new URL(video.youtube_url);
       const id = url.searchParams.get("v");
       if (url.hostname !== "www.youtube.com" || url.pathname !== "/watch" || !/^[A-Za-z0-9_-]{11}$/.test(id || "")) return;
-      link.href = url.href;
+      link.href = 'uzivo.html?v=3';
       const age = Date.now() - Date.parse(video.live_verified_at || "");
       const live = video.is_live === true && age >= -60000 && age < 45*60*1000;
       link.textContent = live ? "🔴 GLEDAJ UŽIVO" : "▶ GLEDAJ PRENOS";
