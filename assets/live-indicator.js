@@ -86,11 +86,20 @@
         const v = await response.json();
         const id = videoId(v.youtube_url);
         const live = Boolean(id && checkedLive(v));
+        const scheduledTime = Date.parse(v.scheduled_start || '');
+        const scheduled = Boolean(!live && id && v.scheduled_video_id === id &&
+          Number.isFinite(scheduledTime) && Date.now() < scheduledTime + 3 * 60 * 60 * 1000);
         badge.hidden = !live;
-        heading.textContent = live ? 'Gledaj prenos uživo' : 'Poslednji objavljeni snimak';
+        heading.textContent = live ? 'Gledaj prenos uživo'
+          : scheduled ? 'Zakazan prenos utakmice' : 'Poslednji objavljeni snimak';
         youtubeButton.href = id ? `https://www.youtube.com/watch?v=${id}` : channelLink;
         youtubeButton.textContent = live ? '▶ GLEDAJ UŽIVO NA YOUTUBE-U ↗'
+          : scheduled ? '▶ OTVORI ZAKAZANI PRENOS ↗'
           : (id ? 'Otvori snimak na YouTube-u ↗' : 'Proveri DScore prenose ↗');
+        if (scheduled && !displayedLiveId) {
+          if (videoDate) videoDate.textContent = 'Zakazano za 07.12.2026. u 19:30 · DIGITAL Score TV';
+          if (videoInfo) videoInfo.textContent = 'Prenos je zakazan. Video možeš otvoriti ovde ili na YouTube-u; oznaka UŽIVO pojavljuje se nakon potvrde emitovanja.';
+        }
         if (live) installLivePlayer(v, id);
         else if (displayedLiveId) {
           displayedLiveId = '';
