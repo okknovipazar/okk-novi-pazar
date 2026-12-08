@@ -54,6 +54,16 @@
     },
     {
       "pozicija": 6,
+      "tim": "Novi Pazar",
+      "odigrano": 10,
+      "pobede": 6,
+      "porazi": 4,
+      "kosevi": "861 : 804",
+      "razlika": 57,
+      "bodovi": 16
+    },
+    {
+      "pozicija": 7,
       "tim": "Prva Petoletka",
       "odigrano": 10,
       "pobede": 6,
@@ -63,7 +73,7 @@
       "bodovi": 16
     },
     {
-      "pozicija": 7,
+      "pozicija": 8,
       "tim": "Miks",
       "odigrano": 10,
       "pobede": 6,
@@ -73,7 +83,7 @@
       "bodovi": 16
     },
     {
-      "pozicija": 8,
+      "pozicija": 9,
       "tim": "Paraćin",
       "odigrano": 10,
       "pobede": 5,
@@ -81,16 +91,6 @@
       "kosevi": "781 : 770",
       "razlika": 11,
       "bodovi": 15
-    },
-    {
-      "pozicija": 9,
-      "tim": "Novi Pazar",
-      "odigrano": 9,
-      "pobede": 5,
-      "porazi": 4,
-      "kosevi": "768 : 747",
-      "razlika": 21,
-      "bodovi": 14
     },
     {
       "pozicija": 10,
@@ -135,13 +135,13 @@
     {
       "pozicija": 14,
       "tim": "Napredak Junior",
-      "odigrano": 9,
+      "odigrano": 10,
       "pobede": 0,
-      "porazi": 9,
-      "kosevi": "603 : 731",
-      "razlika": -128,
-      "bodovi": 9
+      "porazi": 10,
+      "kosevi": "660 : 824",
+      "razlika": -164,
+      "bodovi": 10
     }
   ],
-  "azurirano": "2026-12-06T21:48:32.734781+00:00"
+  "azurirano": "2026-12-08T04:18:41.480348+00:00"
 }
