@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#08132e">
-  <meta name="description" content="Snimci utakmica OKK Novi Pazar sa zvaničnog YouTube kanala RKS Centralna Srbija. Prenosi uživo su na DScore stranici.">
+  <meta name="description" content="Snimci utakmica OKK Novi Pazar sa YouTube kanala RKS Centralna Srbija i DIGITAL Score TV. Prenosi uživo su na DScore stranici.">
   <title>Snimci utakmica | OKK Novi Pazar</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,15 +31,15 @@
     <a href="./" class="brand"><img src="assets/logo.png" alt="Grb OKK Novi Pazar"><span>OKK NOVI PAZAR<small>KOŠARKAŠKI KLUB · 1969</small></span></a>
     <nav aria-label="Navigacija"><a href="./">Početna</a><a href="./#utakmice">Utakmice</a><a href="tabela.html">Tabela</a><a href="rezultati.html">Rezultati</a><a href="uzivo.html">Uživo</a><a href="snimci.html" aria-current="page">Snimci</a></nav>
   </div></header>
-  <section class="hero"><div class="container"><div class="eyebrow">VIDEO ARHIVA · RKS CENTRALNA SRBIJA</div><h1>SNIMCI UTAKMICA.</h1><p>Pogledaj prethodne utakmice OKK Novi Pazar. Snimke pronalazimo među javnim YouTube objavama RKS Centralna Srbija. Za aktivne prenose poseti našu stranicu UŽIVO.</p>
-    <div class="buttons"><a class="btn primary" href="uzivo.html">● Prenosi uživo — DScore</a><a class="btn outline" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@rkscentralnasrbija9558">RKS YouTube kanal ↗</a></div>
+  <section class="hero"><div class="container"><div class="eyebrow">VIDEO ARHIVA · OKK NOVI PAZAR</div><h1>SNIMCI UTAKMICA.</h1><p>Pogledaj prethodne utakmice OKK Novi Pazar. Snimke pronalazimo među javnim YouTube objavama RKS Centralna Srbija i DIGITAL Score TV. Za aktivne prenose poseti našu stranicu UŽIVO.</p>
+    <div class="buttons"><a class="btn primary" href="uzivo.html">● Prenosi uživo — DScore</a><a class="btn outline" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@rkscentralnasrbija9558">RKS YouTube kanal ↗</a><a class="btn outline" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/channel/UCCowik_MtwVKfLBrkxG5YvQ">DIGITAL Score TV ↗</a></div>
   </div></section>
   <main class="container main"><div class="sectiontop"><div><div class="eyebrow" style="color:#2b59bf">SENIORSKI TIM</div><h2>POGLEDAJ PONOVO</h2></div><p id="info" class="hint" role="status">Učitavanje video arhive…</p></div>
     <div id="videos" class="grid"></div>
-    <div id="empty" class="empty" hidden><strong>Trenutno nema pronađenih snimaka.</strong> Kada RKS objavi javno dostupan kompletan snimak utakmice OKK Novi Pazar, pojaviće se ovde. U međuvremenu možeš pogledati njihov YouTube kanal.</div>
-    <p class="note">Prikazujemo javne snimke sa zvaničnog YouTube kanala. Ako video nije dozvoljen za reprodukciju na našem sajtu, koristi dugme „Gledaj na YouTube-u“. Video snimci ostaju kod svog izdavača.</p>
+    <div id="empty" class="empty" hidden><strong>Trenutno nema pronađenih snimaka.</strong> Kada RKS ili DIGITAL Score TV objave javno dostupan kompletan snimak utakmice OKK Novi Pazar, pojaviće se ovde.</div>
+    <p class="note">Prikazujemo javne snimke sa oba YouTube kanala. Ako video nije dozvoljen za reprodukciju na našem sajtu, koristi dugme „Gledaj na YouTube-u“. Video snimci ostaju kod svog izdavača.</p>
   </main>
-  <footer><div class="container">© OKK Novi Pazar · Video izvor: RKS Centralna Srbija · <a href="./">Početna</a> · <a href="uzivo.html">Uživo</a></div></footer>
+  <footer><div class="container">© OKK Novi Pazar · Video izvori: RKS Centralna Srbija i DIGITAL Score TV · <a href="./">Početna</a> · <a href="uzivo.html">Uživo</a></div></footer>
   <script>
   (async()=>{
     'use strict';
@@ -58,7 +58,7 @@
       play.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+item.id+'?autoplay=1&rel=0';f.title=item.title||'Snimak utakmice';f.allow='autoplay;encrypted-media;picture-in-picture;fullscreen';f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;thumb.replaceChildren(f)});
       thumb.append(play);
       const body=document.createElement('div');body.className='body';
-      const source=document.createElement('div');source.className='source';source.textContent='RKS CENTRALNA SRBIJA · SNIMAK';
+      const source=document.createElement('div');source.className='source';source.textContent=(item.source||'RKS Centralna Srbija').toUpperCase()+' · SNIMAK';
       const title=document.createElement('h3');title.textContent=item.title||'Utakmica OKK Novi Pazar';
       const meta=document.createElement('div');meta.className='meta';const date=item.date?new Date(item.date+'T12:00:00'):null;
       meta.textContent=(date&&!isNaN(date.getTime())?fmt.format(date):'Objavljen snimak')+(item.duration_seconds?' · '+Math.round(item.duration_seconds/60)+' min':'');
@@ -70,10 +70,10 @@
       if(!response.ok)throw new Error('Video arhiva nije dostupna.');
       const data=await response.json();
       const videos=Array.isArray(data.videos)?data.videos.filter(v=>v&&validId(v.id)):[];
-      videos.forEach(render);
+      videos.sort((a,b)=>(Date.parse(b.published_at||b.date)||0)-(Date.parse(a.published_at||a.date)||0)).forEach(render);
       empty.hidden=videos.length>0;
-      if(videos.length)info.textContent='Pronađeni snimci: '+videos.length+'. Arhiva se automatski proverava nekoliko puta dnevno.';
-      else info.textContent='Nema snimaka u evidenciji. Pokreni GitHub Actions proveru RKS snimaka.';
+      if(videos.length)info.textContent='Pronađeni snimci: '+videos.length+'. Oba kanala se automatski proveravaju na svakih sat vremena.';
+      else info.textContent='Nema snimaka u evidenciji. Arhiva će se dopuniti nakon naredne uspešne provere.';
     }catch(e){empty.hidden=false;info.textContent='Podaci još nisu dostupni. Proveri objavljivanje fajla rks-snimci.json.';}
   })();
   </script>

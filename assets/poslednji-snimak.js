@@ -74,7 +74,7 @@
               <a class="okk-video-btn" id="okk-video-watch" href="snimci.html">POGLEDAJ SNIMAK ↗</a>
               <a class="okk-video-btn secondary" href="snimci.html">VIDEO ARHIVA</a>
             </div>
-            <div class="okk-video-note">Najnoviji snimak se prikazuje automatski nakon objave na RKS kanalu.</div>
+            <div class="okk-video-note">Najnoviji snimak se prikazuje automatski nakon objave na RKS ili DIGITAL Score TV kanalu.</div>
           </div>
         </article>
       </div>
@@ -112,7 +112,7 @@
         img.hidden = false;
         img.onerror = () => { img.hidden = true; };
         document.getElementById('okk-video-title').textContent = title;
-        const score = title.match(/\b\d{1,3}\s*:\s*\d{1,3}\b/);
+        const score = String(video.score || title).match(/\b\d{1,3}\s*:\s*\d{1,3}\b/);
         const scoreBox = document.getElementById('okk-video-score');
         if (score) { scoreBox.textContent = 'REZULTAT  ' + score[0]; scoreBox.hidden = false; }
         else { scoreBox.hidden = true; scoreBox.textContent = ''; }
@@ -122,7 +122,7 @@
           dateText = `Objavljeno: ${day}.${month}.${year}.`;
         }
         document.getElementById('okk-video-date').textContent = dateText;
-        document.getElementById('okk-video-source').textContent = 'RKS CENTRALNA SRBIJA · VIDEO SNIMAK';
+        document.getElementById('okk-video-source').textContent = String(video.source || 'RKS Centralna Srbija').toUpperCase() + ' · VIDEO SNIMAK';
       } catch (e) {
         setFallback();
         console.info('Poslednji snimak nije ucitan:', e.message);
