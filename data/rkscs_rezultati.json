@@ -698,9 +698,9 @@
       "vreme": "19:30",
       "domacin": "Novi Pazar",
       "gost": "Napredak Junior",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 93,
+      "poeni_gost": 57,
+      "status": "zavrsena"
     },
     {
       "kolo": 11,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-07T14:06:40.674085+00:00"
+  "azurirano": "2026-12-08T03:45:13.546726+00:00"
 }
