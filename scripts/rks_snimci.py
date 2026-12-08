@@ -181,7 +181,7 @@ def main():
         vid = item.get("id", "") if isinstance(item, dict) else ""
         if re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
             combined[vid] = {**combined.get(vid, {}), **item}
-    videos = sorted(combined.values(), key=lambda x: x.get("published_at", ""), reverse=True)[:MAX_SAVED]
+    videos = sorted(combined.values(), key=lambda x: x.get("published_at") or x.get("date", ""), reverse=True)[:MAX_SAVED]
     result = {"channel": CHANNEL_LINK, "channel_name": "RKS Centralna Srbija", "channels": [CHANNEL_LINK, DSCORE_LINK], "videos": videos}
     if result == {k: existing.get(k) for k in ("channel", "channel_name", "channels", "videos")}:
         print(f"Bez promene. U arhivi: {len(videos)} snimaka.")
