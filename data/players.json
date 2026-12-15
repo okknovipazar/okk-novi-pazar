@@ -82,5 +82,10 @@
     "position": "Plej",
     "image": "/assets/players/besim-bruncevic-card.webp",
     "image_full": "/assets/players/besim-bruncevic-full.webp"
+  },
+  {
+    "name": "Salahudin Biševac",
+    "number": "16",
+    "position": "Plej"
   }
 ]
