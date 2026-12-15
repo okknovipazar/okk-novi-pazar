@@ -754,20 +754,20 @@
     },
     {
       "kolo": 11,
-      "datum": "2026-12-12",
-      "vreme": "19:00",
-      "domacin": "Plana",
-      "gost": "Miks",
+      "datum": "2026-12-13",
+      "vreme": "16:00",
+      "domacin": "Babajić",
+      "gost": "Novi Pazar",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
     },
     {
       "kolo": 11,
-      "datum": "2026-12-13",
-      "vreme": "16:00",
-      "domacin": "Babajić",
-      "gost": "Novi Pazar",
+      "datum": "2026-12-17",
+      "vreme": "20:00",
+      "domacin": "Plana",
+      "gost": "Miks",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-14T17:56:14.244475+00:00"
+  "azurirano": "2026-12-15T14:21:38.092984+00:00"
 }
