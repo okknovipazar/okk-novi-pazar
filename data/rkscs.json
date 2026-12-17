@@ -34,16 +34,6 @@
     },
     {
       "pozicija": 4,
-      "tim": "Prva Petoletka",
-      "odigrano": 11,
-      "pobede": 7,
-      "porazi": 4,
-      "kosevi": "944 : 878",
-      "razlika": 66,
-      "bodovi": 18
-    },
-    {
-      "pozicija": 5,
       "tim": "Svilajnac",
       "odigrano": 11,
       "pobede": 7,
@@ -53,7 +43,27 @@
       "bodovi": 18
     },
     {
+      "pozicija": 5,
+      "tim": "Prva Petoletka",
+      "odigrano": 11,
+      "pobede": 7,
+      "porazi": 4,
+      "kosevi": "944 : 878",
+      "razlika": 66,
+      "bodovi": 18
+    },
+    {
       "pozicija": 6,
+      "tim": "Miks",
+      "odigrano": 11,
+      "pobede": 7,
+      "porazi": 4,
+      "kosevi": "846 : 849",
+      "razlika": -3,
+      "bodovi": 18
+    },
+    {
+      "pozicija": 7,
       "tim": "Šabac",
       "odigrano": 11,
       "pobede": 6,
@@ -63,23 +73,13 @@
       "bodovi": 17
     },
     {
-      "pozicija": 7,
+      "pozicija": 8,
       "tim": "Novi Pazar",
       "odigrano": 10,
       "pobede": 6,
       "porazi": 4,
       "kosevi": "861 : 804",
       "razlika": 57,
-      "bodovi": 16
-    },
-    {
-      "pozicija": 8,
-      "tim": "Miks",
-      "odigrano": 10,
-      "pobede": 6,
-      "porazi": 4,
-      "kosevi": "769 : 777",
-      "razlika": -8,
       "bodovi": 16
     },
     {
@@ -95,12 +95,12 @@
     {
       "pozicija": 10,
       "tim": "Plana",
-      "odigrano": 10,
+      "odigrano": 11,
       "pobede": 3,
-      "porazi": 7,
-      "kosevi": "743 : 791",
-      "razlika": -48,
-      "bodovi": 13
+      "porazi": 8,
+      "kosevi": "815 : 868",
+      "razlika": -53,
+      "bodovi": 14
     },
     {
       "pozicija": 11,
@@ -143,5 +143,5 @@
       "bodovi": 10
     }
   ],
-  "azurirano": "2026-12-12T07:39:48.949338+00:00"
+  "azurirano": "2026-12-17T23:36:11.131634+00:00"
 }
