@@ -4,6 +4,16 @@
   "tabela": [
     {
       "pozicija": 1,
+      "tim": "Požarevac",
+      "odigrano": 11,
+      "pobede": 9,
+      "porazi": 2,
+      "kosevi": "902 : 796",
+      "razlika": 106,
+      "bodovi": 20
+    },
+    {
+      "pozicija": 2,
       "tim": "Železničar",
       "odigrano": 11,
       "pobede": 9,
@@ -13,27 +23,27 @@
       "bodovi": 20
     },
     {
-      "pozicija": 2,
-      "tim": "Zekas 75",
-      "odigrano": 11,
-      "pobede": 8,
-      "porazi": 3,
-      "kosevi": "941 : 861",
-      "razlika": 80,
-      "bodovi": 19
-    },
-    {
       "pozicija": 3,
-      "tim": "Požarevac",
-      "odigrano": 10,
+      "tim": "Zekas 75",
+      "odigrano": 12,
       "pobede": 8,
-      "porazi": 2,
-      "kosevi": "815 : 718",
-      "razlika": 97,
-      "bodovi": 18
+      "porazi": 4,
+      "kosevi": "1019 : 948",
+      "razlika": 71,
+      "bodovi": 20
     },
     {
       "pozicija": 4,
+      "tim": "Šabac",
+      "odigrano": 12,
+      "pobede": 7,
+      "porazi": 5,
+      "kosevi": "985 : 955",
+      "razlika": 30,
+      "bodovi": 19
+    },
+    {
+      "pozicija": 5,
       "tim": "Svilajnac",
       "odigrano": 11,
       "pobede": 7,
@@ -43,7 +53,7 @@
       "bodovi": 18
     },
     {
-      "pozicija": 5,
+      "pozicija": 6,
       "tim": "Prva Petoletka",
       "odigrano": 11,
       "pobede": 7,
@@ -53,7 +63,7 @@
       "bodovi": 18
     },
     {
-      "pozicija": 6,
+      "pozicija": 7,
       "tim": "Miks",
       "odigrano": 11,
       "pobede": 7,
@@ -63,33 +73,23 @@
       "bodovi": 18
     },
     {
-      "pozicija": 7,
-      "tim": "Šabac",
-      "odigrano": 11,
+      "pozicija": 8,
+      "tim": "Paraćin",
+      "odigrano": 12,
       "pobede": 6,
-      "porazi": 5,
-      "kosevi": "896 : 891",
-      "razlika": 5,
-      "bodovi": 17
+      "porazi": 6,
+      "kosevi": "952 : 948",
+      "razlika": 4,
+      "bodovi": 18
     },
     {
-      "pozicija": 8,
+      "pozicija": 9,
       "tim": "Novi Pazar",
       "odigrano": 10,
       "pobede": 6,
       "porazi": 4,
       "kosevi": "861 : 804",
       "razlika": 57,
-      "bodovi": 16
-    },
-    {
-      "pozicija": 9,
-      "tim": "Paraćin",
-      "odigrano": 11,
-      "pobede": 5,
-      "porazi": 6,
-      "kosevi": "857 : 860",
-      "razlika": -3,
       "bodovi": 16
     },
     {
@@ -104,22 +104,22 @@
     },
     {
       "pozicija": 11,
+      "tim": "Smederevo 1953",
+      "odigrano": 11,
+      "pobede": 3,
+      "porazi": 8,
+      "kosevi": "844 : 912",
+      "razlika": -68,
+      "bodovi": 14
+    },
+    {
+      "pozicija": 12,
       "tim": "Polet",
       "odigrano": 10,
       "pobede": 3,
       "porazi": 7,
       "kosevi": "786 : 818",
       "razlika": -32,
-      "bodovi": 13
-    },
-    {
-      "pozicija": 12,
-      "tim": "Smederevo 1953",
-      "odigrano": 10,
-      "pobede": 3,
-      "porazi": 7,
-      "kosevi": "756 : 817",
-      "razlika": -61,
       "bodovi": 13
     },
     {
@@ -135,13 +135,13 @@
     {
       "pozicija": 14,
       "tim": "Napredak Junior",
-      "odigrano": 10,
+      "odigrano": 11,
       "pobede": 0,
-      "porazi": 10,
-      "kosevi": "660 : 824",
-      "razlika": -164,
-      "bodovi": 10
+      "porazi": 11,
+      "kosevi": "724 : 913",
+      "razlika": -189,
+      "bodovi": 11
     }
   ],
-  "azurirano": "2026-12-17T23:36:11.131634+00:00"
+  "azurirano": "2026-12-18T21:07:15.210153+00:00"
 }
