@@ -734,26 +734,6 @@
     },
     {
       "kolo": 11,
-      "datum": "2026-12-12",
-      "vreme": "16:00",
-      "domacin": "Smederevo 1953",
-      "gost": "Požarevac",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
-    },
-    {
-      "kolo": 11,
-      "datum": "2026-12-12",
-      "vreme": "16:00",
-      "domacin": "Napredak Junior",
-      "gost": "Polet",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
-    },
-    {
-      "kolo": 11,
       "datum": "2026-12-13",
       "vreme": "16:00",
       "domacin": "Babajić",
@@ -771,6 +751,26 @@
       "poeni_domacin": 72,
       "poeni_gost": 77,
       "status": "zavrsena"
+    },
+    {
+      "kolo": 11,
+      "datum": "2026-12-23",
+      "vreme": "20:00",
+      "domacin": "Smederevo 1953",
+      "gost": "Požarevac",
+      "poeni_domacin": null,
+      "poeni_gost": null,
+      "status": "zakazana"
+    },
+    {
+      "kolo": 11,
+      "datum": "2026-12-28",
+      "vreme": "17:30",
+      "domacin": "Napredak Junior",
+      "gost": "Polet",
+      "poeni_domacin": null,
+      "poeni_gost": null,
+      "status": "zakazana"
     },
     {
       "kolo": 12,
@@ -844,8 +844,18 @@
     },
     {
       "kolo": 13,
-      "datum": "2026-12-26",
-      "vreme": "00:00",
+      "datum": "2026-12-25",
+      "vreme": "18:00",
+      "domacin": "Babajić",
+      "gost": "Šabac",
+      "poeni_domacin": null,
+      "poeni_gost": null,
+      "status": "zakazana"
+    },
+    {
+      "kolo": 13,
+      "datum": "2026-12-25",
+      "vreme": "18:30",
       "domacin": "Železničar",
       "gost": "Prva Petoletka",
       "poeni_domacin": null,
@@ -854,18 +864,8 @@
     },
     {
       "kolo": 13,
-      "datum": "2026-12-26",
-      "vreme": "00:00",
-      "domacin": "Smederevo 1953",
-      "gost": "Svilajnac",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
-    },
-    {
-      "kolo": 13,
-      "datum": "2026-12-26",
-      "vreme": "00:00",
+      "datum": "2026-12-25",
+      "vreme": "19:30",
       "domacin": "Zekas 75",
       "gost": "Paraćin",
       "poeni_domacin": null,
@@ -875,9 +875,9 @@
     {
       "kolo": 13,
       "datum": "2026-12-26",
-      "vreme": "00:00",
-      "domacin": "Napredak Junior",
-      "gost": "Požarevac",
+      "vreme": "16:00",
+      "domacin": "Smederevo 1953",
+      "gost": "Svilajnac",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
@@ -885,17 +885,7 @@
     {
       "kolo": 13,
       "datum": "2026-12-26",
-      "vreme": "00:00",
-      "domacin": "Babajić",
-      "gost": "Šabac",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
-    },
-    {
-      "kolo": 13,
-      "datum": "2026-12-26",
-      "vreme": "00:00",
+      "vreme": "19:00",
       "domacin": "Plana",
       "gost": "Polet",
       "poeni_domacin": null,
@@ -905,7 +895,17 @@
     {
       "kolo": 13,
       "datum": "2026-12-26",
-      "vreme": "00:00",
+      "vreme": "19:30",
+      "domacin": "Napredak Junior",
+      "gost": "Požarevac",
+      "poeni_domacin": null,
+      "poeni_gost": null,
+      "status": "zakazana"
+    },
+    {
+      "kolo": 13,
+      "datum": "2026-12-27",
+      "vreme": "18:00",
       "domacin": "Miks",
       "gost": "Novi Pazar",
       "poeni_domacin": null,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-17T23:00:20.641091+00:00"
+  "azurirano": "2026-12-18T16:28:19.314482+00:00"
 }
