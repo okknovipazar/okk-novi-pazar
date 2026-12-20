@@ -44,6 +44,26 @@
     },
     {
       "pozicija": 5,
+      "tim": "Miks",
+      "odigrano": 12,
+      "pobede": 8,
+      "porazi": 4,
+      "kosevi": "931 : 928",
+      "razlika": 3,
+      "bodovi": 20
+    },
+    {
+      "pozicija": 6,
+      "tim": "Prva Petoletka",
+      "odigrano": 12,
+      "pobede": 7,
+      "porazi": 5,
+      "kosevi": "1023 : 963",
+      "razlika": 60,
+      "bodovi": 19
+    },
+    {
+      "pozicija": 7,
       "tim": "Šabac",
       "odigrano": 12,
       "pobede": 7,
@@ -51,26 +71,6 @@
       "kosevi": "985 : 955",
       "razlika": 30,
       "bodovi": 19
-    },
-    {
-      "pozicija": 6,
-      "tim": "Prva Petoletka",
-      "odigrano": 11,
-      "pobede": 7,
-      "porazi": 4,
-      "kosevi": "944 : 878",
-      "razlika": 66,
-      "bodovi": 18
-    },
-    {
-      "pozicija": 7,
-      "tim": "Miks",
-      "odigrano": 11,
-      "pobede": 7,
-      "porazi": 4,
-      "kosevi": "846 : 849",
-      "razlika": -3,
-      "bodovi": 18
     },
     {
       "pozicija": 8,
@@ -143,5 +143,5 @@
       "bodovi": 11
     }
   ],
-  "azurirano": "2026-12-20T19:17:08.267077+00:00"
+  "azurirano": "2026-12-20T23:28:33.170595+00:00"
 }
