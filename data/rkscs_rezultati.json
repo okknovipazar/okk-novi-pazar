@@ -808,9 +808,9 @@
       "vreme": "15:00",
       "domacin": "Svilajnac",
       "gost": "Železničar",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 91,
+      "poeni_gost": 90,
+      "status": "zavrsena"
     },
     {
       "kolo": 12,
@@ -818,9 +818,9 @@
       "vreme": "17:30",
       "domacin": "Polet",
       "gost": "Babajić",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 93,
+      "poeni_gost": 73,
+      "status": "zavrsena"
     },
     {
       "kolo": 12,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-18T20:45:59.438887+00:00"
+  "azurirano": "2026-12-20T18:46:02.568005+00:00"
 }
