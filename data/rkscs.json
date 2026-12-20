@@ -4,6 +4,16 @@
   "tabela": [
     {
       "pozicija": 1,
+      "tim": "Železničar",
+      "odigrano": 12,
+      "pobede": 9,
+      "porazi": 3,
+      "kosevi": "1102 : 956",
+      "razlika": 146,
+      "bodovi": 21
+    },
+    {
+      "pozicija": 2,
       "tim": "Požarevac",
       "odigrano": 11,
       "pobede": 9,
@@ -13,17 +23,17 @@
       "bodovi": 20
     },
     {
-      "pozicija": 2,
-      "tim": "Železničar",
-      "odigrano": 11,
-      "pobede": 9,
-      "porazi": 2,
-      "kosevi": "1012 : 865",
-      "razlika": 147,
+      "pozicija": 3,
+      "tim": "Svilajnac",
+      "odigrano": 12,
+      "pobede": 8,
+      "porazi": 4,
+      "kosevi": "896 : 899",
+      "razlika": -3,
       "bodovi": 20
     },
     {
-      "pozicija": 3,
+      "pozicija": 4,
       "tim": "Zekas 75",
       "odigrano": 12,
       "pobede": 8,
@@ -33,7 +43,7 @@
       "bodovi": 20
     },
     {
-      "pozicija": 4,
+      "pozicija": 5,
       "tim": "Šabac",
       "odigrano": 12,
       "pobede": 7,
@@ -41,16 +51,6 @@
       "kosevi": "985 : 955",
       "razlika": 30,
       "bodovi": 19
-    },
-    {
-      "pozicija": 5,
-      "tim": "Svilajnac",
-      "odigrano": 11,
-      "pobede": 7,
-      "porazi": 4,
-      "kosevi": "805 : 809",
-      "razlika": -4,
-      "bodovi": 18
     },
     {
       "pozicija": 6,
@@ -94,6 +94,16 @@
     },
     {
       "pozicija": 10,
+      "tim": "Polet",
+      "odigrano": 11,
+      "pobede": 4,
+      "porazi": 7,
+      "kosevi": "879 : 891",
+      "razlika": -12,
+      "bodovi": 15
+    },
+    {
+      "pozicija": 11,
       "tim": "Plana",
       "odigrano": 11,
       "pobede": 3,
@@ -103,7 +113,7 @@
       "bodovi": 14
     },
     {
-      "pozicija": 11,
+      "pozicija": 12,
       "tim": "Smederevo 1953",
       "odigrano": 11,
       "pobede": 3,
@@ -113,24 +123,14 @@
       "bodovi": 14
     },
     {
-      "pozicija": 12,
-      "tim": "Polet",
-      "odigrano": 10,
-      "pobede": 3,
-      "porazi": 7,
-      "kosevi": "786 : 818",
-      "razlika": -32,
-      "bodovi": 13
-    },
-    {
       "pozicija": 13,
       "tim": "Babajić",
-      "odigrano": 10,
+      "odigrano": 11,
       "pobede": 2,
-      "porazi": 8,
-      "kosevi": "672 : 804",
-      "razlika": -132,
-      "bodovi": 12
+      "porazi": 9,
+      "kosevi": "745 : 897",
+      "razlika": -152,
+      "bodovi": 13
     },
     {
       "pozicija": 14,
@@ -143,5 +143,5 @@
       "bodovi": 11
     }
   ],
-  "azurirano": "2026-12-18T21:07:15.210153+00:00"
+  "azurirano": "2026-12-20T19:17:08.267077+00:00"
 }
