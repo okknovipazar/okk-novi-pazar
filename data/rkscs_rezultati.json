@@ -828,9 +828,9 @@
       "vreme": "19:00",
       "domacin": "Prva Petoletka",
       "gost": "Miks",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 79,
+      "poeni_gost": 85,
+      "status": "zavrsena"
     },
     {
       "kolo": 12,
@@ -838,6 +838,16 @@
       "vreme": "19:00",
       "domacin": "Novi Pazar",
       "gost": "Plana",
+      "poeni_domacin": null,
+      "poeni_gost": null,
+      "status": "zakazana"
+    },
+    {
+      "kolo": 13,
+      "datum": "2026-12-24",
+      "vreme": "19:30",
+      "domacin": "Zekas 75",
+      "gost": "Paraćin",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
@@ -858,16 +868,6 @@
       "vreme": "18:30",
       "domacin": "Železničar",
       "gost": "Prva Petoletka",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
-    },
-    {
-      "kolo": 13,
-      "datum": "2026-12-25",
-      "vreme": "19:30",
-      "domacin": "Zekas 75",
-      "gost": "Paraćin",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-20T18:46:02.568005+00:00"
+  "azurirano": "2026-12-20T22:44:21.495152+00:00"
 }
