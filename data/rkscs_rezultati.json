@@ -734,16 +734,6 @@
     },
     {
       "kolo": 11,
-      "datum": "2026-12-13",
-      "vreme": "16:00",
-      "domacin": "Babajić",
-      "gost": "Novi Pazar",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
-    },
-    {
-      "kolo": 11,
       "datum": "2026-12-17",
       "vreme": "20:00",
       "domacin": "Plana",
@@ -764,8 +754,18 @@
     },
     {
       "kolo": 11,
-      "datum": "2026-12-28",
-      "vreme": "17:30",
+      "datum": "2026-12-27",
+      "vreme": "16:00",
+      "domacin": "Babajić",
+      "gost": "Novi Pazar",
+      "poeni_domacin": null,
+      "poeni_gost": null,
+      "status": "zakazana"
+    },
+    {
+      "kolo": 11,
+      "datum": "2026-12-29",
+      "vreme": "15:30",
       "domacin": "Napredak Junior",
       "gost": "Polet",
       "poeni_domacin": null,
@@ -838,9 +838,9 @@
       "vreme": "19:00",
       "domacin": "Novi Pazar",
       "gost": "Plana",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 89,
+      "poeni_gost": 78,
+      "status": "zavrsena"
     },
     {
       "kolo": 13,
@@ -874,10 +874,10 @@
     },
     {
       "kolo": 13,
-      "datum": "2026-12-26",
-      "vreme": "16:00",
-      "domacin": "Smederevo 1953",
-      "gost": "Svilajnac",
+      "datum": "2026-12-25",
+      "vreme": "20:15",
+      "domacin": "Miks",
+      "gost": "Novi Pazar",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
@@ -885,9 +885,9 @@
     {
       "kolo": 13,
       "datum": "2026-12-26",
-      "vreme": "19:00",
-      "domacin": "Plana",
-      "gost": "Polet",
+      "vreme": "16:00",
+      "domacin": "Smederevo 1953",
+      "gost": "Svilajnac",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
@@ -904,10 +904,10 @@
     },
     {
       "kolo": 13,
-      "datum": "2026-12-27",
-      "vreme": "18:00",
-      "domacin": "Miks",
-      "gost": "Novi Pazar",
+      "datum": "2026-12-26",
+      "vreme": "20:00",
+      "domacin": "Plana",
+      "gost": "Polet",
       "poeni_domacin": null,
       "poeni_gost": null,
       "status": "zakazana"
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-20T22:44:21.495152+00:00"
+  "azurirano": "2026-12-21T19:55:12.905832+00:00"
 }
