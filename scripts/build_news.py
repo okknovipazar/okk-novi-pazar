@@ -135,7 +135,7 @@ def main():
 <div class="row"><a class="bt b" href="../../#vesti">Sve vesti</a><button class="bt p" id="podeli" type="button">Podeli vest</button></div>
 </main>
 {FOOT}
-<script src="../../assets/novi.js?v=1" defer></script>
+<script src="../../assets/novi.js?v=2" defer></script>
 </body>
 </html>"""
 

@@ -55,7 +55,7 @@
     try { await navigator.clipboard.writeText(url); dugme.textContent = 'Link je kopiran'; } catch { window.prompt('Kopiraj link:', url); }
   });
 
-  json('settings').then(s => { podesavanja(s); if ($('pl')) tim(s); }).catch(() => { if ($('pl')) tim({}); });
+  const timSpreman = json('settings').then(s => { podesavanja(s); if ($('pl')) return tim(s); }).catch(() => { if ($('pl')) return tim({}); });
   if (!$('gm')) return;
 
   /* ---------- početna: utakmice ---------- */
@@ -185,8 +185,14 @@
     [...a.children].forEach((d, i) => d.addEventListener('click', () => s.scrollBy({ left: (i ? 1 : -1) * s.clientWidth * .8, behavior: mirno ? 'auto' : 'smooth' })));
   });
 
-  const sveze = () => { utakmice(); tabela(); };
-  sveze(); vesti(); snimci();
+  const sveze = () => Promise.all([utakmice(), tabela()]);
+  // Link sa druge strane (npr. ./#tim): kad se sadržaj učita, vrati se na pravi deo.
+  let pomerio = false;
+  ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(d => addEventListener(d, () => { pomerio = true; }, { once: true, passive: true }));
+  Promise.allSettled([sveze(), vesti(), snimci(), timSpreman]).then(() => {
+    const deo = location.hash.length > 1 && $(location.hash.slice(1));
+    if (deo && !pomerio) requestAnimationFrame(() => deo.scrollIntoView({ behavior: 'instant', block: 'start' }));
+  });
   setInterval(() => { if (!document.hidden) sveze(); }, 60000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) sveze(); });
 })();
