@@ -7,6 +7,16 @@
   ],
   "videos": [
     {
+      "id": "xi9pqVUJutc",
+      "title": "1 MRL Zapad Novi Pazar - Plana",
+      "date": "2026-12-20",
+      "published_at": "2026-12-20T23:01:13Z",
+      "duration_seconds": 7526,
+      "youtube_url": "https://www.youtube.com/watch?v=xi9pqVUJutc",
+      "thumbnail_url": "https://i.ytimg.com/vi/xi9pqVUJutc/hqdefault.jpg",
+      "source": "DIGITAL Score TV"
+    },
+    {
       "id": "shzgkMwQzjc",
       "title": "1 MRL Zapad Novi Pazar - Napredak Junior 93:57",
       "date": "2026-12-08",
@@ -186,5 +196,5 @@
       "source": "RKS Centralna Srbija"
     }
   ],
-  "updated_at": "2026-12-11T19:41:18.311638+00:00"
+  "updated_at": "2026-12-22T01:29:04.286128+00:00"
 }
