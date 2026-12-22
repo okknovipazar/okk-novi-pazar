@@ -80,5 +80,23 @@
     "status": "zavrsena",
     "home_score": 95,
     "away_score": 78
+  },
+  {
+    "round": "13. kolo",
+    "date": "2026-12-25",
+    "time": "20:15",
+    "home": "Miks",
+    "away": "OKK Novi Pazar",
+    "venue": "Šabac",
+    "status": "zakazana"
+  },
+  {
+    "round": "11. kolo",
+    "date": "2026-12-27",
+    "time": "16:00",
+    "home": "Babajić",
+    "away": "OKK Novi Pazar",
+    "venue": "Mionica",
+    "status": "zakazana"
   }
 ]

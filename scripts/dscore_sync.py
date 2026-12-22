@@ -78,6 +78,9 @@ def match_video(video, games):
         return None
     if re.search(r'\b(zkk|zenska|zene|kadeti|juniori|pioniri|u14|u16|u18|u19|u20)\b', title):
         return None
+    # Isti kanal prenosi i druge sportove: odbojku (OK, ŽOK), rukomet i fudbal.
+    if re.search(r'\b(ok|zok|mok|rk|zrk|ork|fk|zfk|kmf|odbojk\w*|rukomet\w*|fudbal\w*|futsal)\b', title):
+        return None
     try:
         date = datetime.fromisoformat(video['published'].replace('Z','+00:00')).date()
     except (ValueError, TypeError):

@@ -25,6 +25,9 @@ content:
         label: Naslov vesti
         type: string
         required: true
+      - name: card_title
+        label: Kraći naslov za početnu stranu (opciono)
+        type: string
       - name: date
         label: Datum objave
         type: date

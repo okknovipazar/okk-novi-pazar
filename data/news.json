@@ -1,6 +1,7 @@
 [
   {
     "title": "DERBI KOLA U ŠAPCU",
+    "card_title": "Derbi kola u Šapcu",
     "date": "2026-10-19",
     "category": "Najava utakmice",
     "summary": "Naš tim u nedelju od 18 časova gostuje Šapcu u trećem kolu Prve muške regionalne lige Zapad.",
@@ -10,6 +11,7 @@
   },
   {
     "title": "DVE OD DVE! PAZAR SLAVI",
+    "card_title": "Dve od dve, Pazar slavi",
     "date": "2026-10-18",
     "category": "Izveštaj",
     "summary": "Plavo-beli su savladali Polet iz Ratine rezultatom 97:80 i nastavili pobednički niz.",
@@ -19,6 +21,7 @@
   },
   {
     "title": "PLAVO-BELI SPREMNI ZA NOVU SEZONU",
+    "card_title": "Plavo-beli spremni za novu sezonu",
     "date": "2026-10-10",
     "category": "Klub",
     "summary": "OKK Novi Pazar nastupa u Prvoj muškoj regionalnoj ligi Zapad. Zajedno za nove pobede!",
@@ -27,6 +30,7 @@
   },
   {
     "title": "DESET POBEDA, JEDAN SAN, VEČNA SLAVA – GENERACIJA BOŠKA ĐOKIĆA KOJA JE ISPISALA ISTORIJU PAZARSKE KOŠARKE!",
+    "card_title": "Deset pobeda, jedan san: generacija Boška Đokića",
     "date": "2026-10-20",
     "category": "Klub",
     "summary": "DESET POBEDA, JEDAN SAN, VEČNA SLAVA – GENERACIJA BOŠKA ĐOKIĆA KOJA JE ISPISALA ISTORIJU PAZARSKE KOŠARKE!",
@@ -36,6 +40,7 @@
   },
   {
     "title": "Mirsad Korać pred gostovanje u Šapcu: „Imamo problema sa bolešću igrača, ali oni koji odu daće sve od sebe“",
+    "card_title": "Mirsad Korać pred gostovanje u Šapcu: „Imamo problema sa bolešću igrača“",
     "date": "2026-10-23",
     "category": "Intervju",
     "summary": "Trener OKK Novi Pazar Mirsad Korać pred prvo gostovanje u Šapcu ističe da ekipa ima problema sa bolešću nekoliko igrača i da je nastup u kompletnom sastavu neizvestan. Ipak, uprkos poteškoćama, Novopazarci su odlučni da protiv kvalitetnog rivala nastave pobednički niz i dođu do treće uzastopne pobede.",
@@ -45,6 +50,7 @@
   },
   {
     "title": "Plavo-beli pali u Šapcu, ali nema predaje – Novi Pazar u nedelju pred svojim navijačima kreće po novu pobedu!",
+    "card_title": "Plavo-beli pali u Šapcu, ali nema predaje",
     "date": "2026-10-25",
     "category": "Izveštaj",
     "summary": "Novi Pazar pružio snažan otpor u Šapcu, domaćin slavio zahvaljujući raspoloženim šuterima.",
@@ -54,6 +60,7 @@
   },
   {
     "title": "VELIKI DERBI U DOGUŠU: NOVI PAZAR DOČEKUJE POŽAREVAC – POTREBNA NAM JE PODRŠKA SA TRIBINA!",
+    "card_title": "Veliki derbi u Dogušu: Novi Pazar dočekuje Požarevac",
     "date": "2026-10-27",
     "category": "Najava utakmice",
     "summary": "Veliki derbi 4. kola! OKK Novi Pazar dočekuje KK Požarevac, jednog od favorita za plasman u viši rang. Obe ekipe imaju skor 2–1, a plavo-belima je potrebna velika podrška sa tribina. U nedelju od 18 časova – svi u Doguš!",
@@ -72,6 +79,7 @@
   },
   {
     "title": "U PARAĆIN PO POVRATAK NA POBEDNIČKI PUT!",
+    "card_title": "U Paraćin po povratak na pobednički put",
     "date": "2026-11-02",
     "category": "Najava utakmice",
     "body": "U PARAĆIN PO POVRATAK NA POBEDNIČKI PUT!\n\nKošarkaši OKK Novi Pazar u subotu, 7. novembra, od 18 časova gostuju ekipi KK Paraćin u okviru 5. kola Prve muške regionalne lige Zapad.\n\nPosle četiri odigrana kola, OKK Novi Pazar zauzima 7. mesto na tabeli, sa skorom od dve pobede i dva poraza, dok se KK Paraćin nalazi na 9. poziciji, sa identičnim učinkom (2–2).\n\nObe ekipe imaju po šest bodova, pa predstojeći susret ima dodatni značaj u borbi za bolji plasman.\n\nNakon dva uzastopna poraza, plavo-beli žele da pokažu karakter, prekinu negativan niz i vrate se na pobednički put.\n\nUtakmica se igra u hali „7. jul“ u Paraćinu, sa početkom u 18 časova.\n\nIdemo, Pazare! 🔵⚪",
@@ -80,6 +88,7 @@
   },
   {
     "title": "NOVI PAZAR SLAVIO U PARAĆINU POSLE DVA PRODUŽETKA",
+    "card_title": "Novi Pazar slavio u Paraćinu posle dva produžetka",
     "date": "2026-11-07",
     "category": "Izveštaj",
     "summary": "KK Paraćin – OKK Novi Pazar 85:88",
@@ -89,6 +98,7 @@
   },
   {
     "title": "Novi Pazar dočekuje neporaženi Svilajnac – veliki izazov u Dogušu",
+    "card_title": "Novi Pazar dočekuje neporaženi Svilajnac",
     "date": "2026-11-09",
     "category": "Najava utakmice",
     "body": "Košarkaši Novog Pazara u nedelju, 15. novembra, od 19 časova u dvorani Doguš dočekuju ekipu Svilajnca, u okviru šestog kola Prve muške regionalne lige Zapad.\n\nPazarci u ovaj susret ulaze sa skorom od tri pobede i dva poraza (3–2), dok gosti iz Svilajnca imaju maksimalan učinak od pet pobeda bez poraza (5–0).\n\nNakon dramatičnog trijumfa u Paraćinu (88:85), ostvarenog posle dva produžetka, izabranici Mirsada Koraća žele da nastave pobednički niz i nanesu Svilajncu prvi poraz u sezoni.\n\nPred domaćim košarkašima je veliki izazov, ali i prilika da pred svojom publikom potvrde kvalitet i ostvare četvrtu prvenstvenu pobedu.\n\nDelegat utakmice je A. Novčić, dok će pravdu deliti D. Dugalić i P. Stanišić.\n\nIz kluba pozivaju sve ljubitelje košarke da u nedelju ispune dvoranu Doguš i pruže podršku ekipi u duelu sa neporaženim liderom.\n\nNaš teren. Naša borba. Naš Pazar!",
@@ -97,6 +107,7 @@
   },
   {
     "title": "NOVI PAZAR SRUŠIO NEPORAŽENI SVILAJNAC – UBEDLJIVIH 92:68!",
+    "card_title": "Novi Pazar srušio neporaženi Svilajnac, ubedljivih 92:68",
     "date": "2026-11-15",
     "category": "Izveštaj",
     "body": "Košarkaši OKK Novi Pazar ostvarili su veliku pobedu u šestom kolu Prve muške regionalne lige Zapad, savladavši na domaćem terenu do sada neporaženi Svilajnac rezultatom 92:68 (18:15, 24:15, 22:14, 28:24).\n\nIzabranici trenera Mirsada Koraća odigrali su odličnu utakmicu i gostima iz Svilajnca naneli prvi prvenstveni poraz, prekinuvši njihov niz od pet uzastopnih pobeda.\n\nPazarci su od početka pokazali odlučnost i veliku energiju. Nakon prve četvrtine, koju su dobili sa 18:15, domaći košarkaši podigli su nivo igre i u drugoj deonici napravili značajnu prednost. Na poluvreme se otišlo rezultatom 42:30.\n\nU nastavku je Novi Pazar potpuno kontrolisao utakmicu. Čvrstom odbranom i efikasnim napadima domaći su dodatno uvećali prednost, pa su u poslednju četvrtinu ušli sa velikih 20 poena viška (64:44).\n\nNi u završnici Pazarci nisu spuštali ritam. Postigli su još 28 poena i zasluženo slavili sa ubedljivih 92:68, potvrdivši da mogu ravnopravno da se nose sa najjačim ekipama lige.\n\nRezultat po četvrtinama\n\nČetvrtina| Novi Pazar| Svilajnac\nI| 18| 15\nII| 24| 15\nIII| 22| 14\nIV| 28| 24\nUkupno| 92| 68\n\nStrelci OKK Novi Pazar\n\n- Asmir Numanović – 23 poena\n- Džejlan Muratović – 21 poen\n- Besim Brunčević – 16 poena\n- Muhamed Salihović – 9 poena\n- Željko Milić – 9 poena\n- Enis Đulović – 6 poena\n- Živan Rankić – 5 poena\n- Altin Islamović – 4 poena\n- Edin Mavrić – 2 poena\n\nStrelci KK Svilajnac\n\n- Anđelić N. (#5) – 16 poena\n- Đorđević M. (#10) – 13 poena\n- Ćušić V. (#15) – 10 poena\n- Tomašević O. (#7) – 9 poena\n- Vasić A. (#6) – 7 poena\n- Vasić V. (#4) – 5 poena\n- Urošević N. (#12) – 3 poena\n\nSLEDEĆI IZAZOV – NEPORAŽENI ŽELEZNIČAR U ČAČKU!\n\nNakon velike pobede protiv Svilajnca, Novi Pazar očekuje novo teško iskušenje.\n\nU sedmom kolu Prve muške regionalne lige Zapad, Pazarci gostuju ekipi Železničara iz Čačka, koja takođe u dosadašnjem toku prvenstva ne zna za poraz.\n\nUtakmica je najavljena za petak, 20. novembar, sa početkom u 18.30 časova, u Čačku.\n\nPosle prekida pobedničkog niza Svilajnca, košarkaši Novog Pazara imaju priliku da još jednom pokažu kvalitet i pokušaju da iznenade još jednog neporaženog rivala.\n\nOKK NOVI PAZAR – SRCE NA TERENU!",
@@ -105,6 +116,7 @@
   },
   {
     "title": "Novi Pazar pred novim velikim izazovom – posle Svilajnca na megdan neporaženom Železničaru",
+    "card_title": "Posle Svilajnca na megdan neporaženom Železničaru",
     "date": "2026-11-16",
     "category": "Najava utakmice",
     "body": "Košarkaše Novog Pazara u petak, 20. novembra, očekuje jedno od najtežih gostovanja u dosadašnjem delu sezone. Izabranici Mirsada Koraća od 18.30 časova u Čačku gostuju ekipi Železničara, u okviru sedmog kola Prve muške regionalne lige Zapad.\n\n**Čačani u ovaj susret ulaze sa maksimalnim učinkom od šest pobeda bez poraza (6–0)**, dok Novi Pazar, sa četiri pobede i dva poraza (4–2), u Čačak putuje u odličnom raspoloženju i sa velikim samopouzdanjem.\n\nPazarci su u prethodna dva kola pokazali karakter, borbenost i kvalitet. Najpre su u Paraćinu, posle velike drame i dva produžetka, slavili rezultatom 88:85, da bi potom pred domaćom publikom savladali do tada neporaženi Svilajnac i naneli mu prvi prvenstveni poraz.\n\nUpravo te dve pobede dale su dodatni vetar u leđa ekipi Mirsada Koraća, koja sada ima priliku da još jednom potvrdi dobru formu protiv jednog od glavnih kandidata za najviši plasman.\n\n**Pred Novim Pazarom je novi ispit – još jedan neporaženi protivnik, ovoga puta na njegovom terenu.**\n\nŽelezničar je odličnim rezultatima na početku prvenstva opravdao ulogu jednog od favorita takmičenja, ali Pazarci su protiv Svilajnca pokazali da umeju da se nose sa ekipama koje imaju maksimalan učinak.\n\nIako domaćinu pripada uloga favorita, Novi Pazar u Čačak ne putuje sa belom zastavom. Dobra atmosfera, rast samopouzdanja i dve uzastopne pobede predstavljaju snažan motiv da se pruži još jedna kvalitetna partija i pokuša ostvariti veliki rezultat.\n\nSusret će biti odigran u sali Prehrambeno-ugostiteljske škole u Čačku, sa početkom u 18.30 časova.\n\nDelegat utakmice je D. Karadinović (Paraćin), dok će pravdu deliti V. Žunić i D. Antonijević (Užice).\n\n**Nakon Svilajnca, može li Novi Pazar da zaustavi još jednu neporaženu ekipu? Odgovor stiže u petak u Čačku.**",
@@ -113,6 +125,7 @@
   },
   {
     "title": "Novi Pazar poklekao u poslednjoj četvrtini Železničar slavio sa 105:89",
+    "card_title": "Novi Pazar poklekao u poslednjoj četvrtini, Železničar slavio 105:89",
     "date": "2026-11-20",
     "category": "Izveštaj",
     "summary": "Tri četvrtine nade, deset minuta za zaborav u Čačku“.",
@@ -122,13 +135,16 @@
   },
   {
     "title": "Paklena nedelja pred košarkašima Novog Pazara – Smederevo stiže u Doguš, pa gostovanje u Rači",
+    "card_title": "Paklena nedelja: Smederevo stiže u Doguš, pa gostovanje u Rači",
     "date": "2026-11-23",
     "body": "# Paklena nedelja pred košarkašima Novog Pazara – Smederevo stiže u Doguš, pa gostovanje u Rači\n\nKošarkaši Novog Pazara u nedelju, 29. novembra, od 17 časova u dvorani „Doguš sport akademi“ dočekuju ekipu Smedereva 1953, u okviru osmog kola Prve muške regionalne lige Zapad. Biće to početak izuzetno zahtevne nedelje u kojoj Pazarce očekuju dve prvenstvene utakmice u razmaku od samo četiri dana.\n\nIzabranici Mirsada Koraća u ovaj susret ulaze sa učinkom od **četiri pobede i tri poraza (4–3)**, nakon poraza na gostovanju neporaženom Železničaru u Čačku.\n\nPrema poslednjoj potvrđenoj tabeli, zaključno sa šestim kolom, Novi Pazar je zauzimao šesto mesto, dok je Smederevo 1953 bilo na sedmoj poziciji, sa skorom od tri pobede i tri poraza (3–3). Rezultat Smedereva iz sedmog kola još nije potvrđen, pa je i njihov trenutni plasman podložan promeni.\n\nPazarci su tokom dosadašnjeg dela prvenstva pokazali da mogu ravnopravno da se nose sa najkvalitetnijim ekipama lige. Posebno se izdvaja velika pobeda nad do tada neporaženim Svilajncem, kojoj je prethodio dramatičan trijumf u Paraćinu, ostvaren posle dva produžetka.\n\nUpravo takve utakmice pokazale su karakter i kvalitet ekipe, koja će protiv Smedereva pokušati da se vrati na pobednički kolosek i upiše peti trijumf u sezoni.\n\n### Paklen raspored – posle Smedereva gostovanje Zekasu 75\n\nPred košarkašima Novog Pazara je izuzetno naporan takmičarski ritam. Samo tri dana nakon nedeljnog susreta sa Smederevom, Pazarce u sredu, 2. decembra, očekuje gostovanje ekipi **Zekas 75 u Rači**, u okviru vanrednog devetog kola prvenstva.\n\nDve utakmice u svega četiri dana predstavljaće ozbiljan test fizičke spremnosti, koncentracije i širine igračkog kadra, ali i priliku da ekipa ostvari važne rezultate i popravi položaj na prvenstvenoj tabeli.\n\nIpak, u taboru Novog Pazara sav fokus usmeren je na nedeljni duel sa Smederevom. Prednost domaćeg terena i podrška navijača mogli bi da imaju značajnu ulogu u borbi za nove bodove.\n\n### Podrška sa tribina kao dodatna snaga\n\nUtakmica protiv Smedereva 1953 igra se u nedelju, 29. novembra, sa početkom u **17 časova**, u dvorani „Doguš sport akademi“ u Novom Pazaru.\n\nDelegat susreta biće **M. Pavlović (Užice)**, dok su za sudije određeni **L. Stanišić (Priboj)** i **M. Babić (Užice)**.\n\nIz kluba pozivaju sve ljubitelje košarke da u nedelju budu uz ekipu, pruže joj podršku sa tribina i pomognu da ovaj zahtevan prvenstveni period započne pobedom.\n\n**Paklena nedelja počinje u Dogušu, nastavlja se u Rači – a cilj je jasan: što više pobeda i što bolji plasman na tabeli!**\n\n**Pazare, nikad nećeš biti sam – mi smo tvoji sinovi!**",
     "image": "/media/c0245b55-0220-4998-8e7d-e60b53dd4456.png",
-    "published": true
+    "published": true,
+    "category": "Najava utakmice"
   },
   {
     "title": "Trojkaška rapsodija u Dogušu – Novi Pazar sa 20 trojki savladao Smederevo!",
+    "card_title": "Trojkaška rapsodija u Dogušu: 20 trojki protiv Smedereva",
     "date": "2026-11-29",
     "category": "Izveštaj",
     "body": "Košarkaši OKK Novog Pazara ostvarili su petu prvenstvenu pobedu u sezoni, savladavši na domaćem parketu ekipu Smedereva 1953 rezultatom 95:78, u okviru 8. kola Prve muške regionalne lige Zapad.\n\nIzabranici Mirsada Koraća priredili su pravu košarkašku predstavu, a posebno impresivno bilo je njihovo izdanje u šutu sa distance. Plavo-beli su pogodili čak 20 trojki, postigavši na taj način 60 od ukupno 95 poena.\n\nNakon rezultatski neizvesne prve četvrtine, koja je pripala gostima, Novopazarci su preuzeli kontrolu nad utakmicom i na poluvreme otišli sa deset poena prednosti (50:40).\n\nKljučna je bila treća deonica, u kojoj je domaći sastav postigao 30 poena, stekao 22 poena prednosti i praktično rešio pitanje pobednika.\n\nPazarci su u završnici sačuvali stečenu prednost i na najbolji mogući način započeli zahtevnu takmičarsku nedelju.\n\nOKK Novi Pazar – Smederevo 1953 95:78\n\n(27:28, 23:12, 30:18, 15:20)\n\nStrelci Novog Pazara: Džejlan Muratović 29, Željko Milić 27, Asmir Numanović 16, Altin Islamović 14, Besim Brunčević 5 i Enis Đulović 4.\n\nStrelci Smedereva: Nikola Vasić 24, Aleksandar Tešić 17, Stefan Tomić 16, Aleksa Ristić 10, Aleksandar Milutinović 4, Nikola Arsić 4 i Aleksandar Janković 3.\n\nPogođene trojke: Novi Pazar 20 – Smederevo 5.\n\nNema odmora – sledi vanredno kolo\n\nNovopazarci nemaju mnogo vremena za slavlje, jer ih već u sredu, 2. decembra, očekuje gostovanje ekipi Zekas 75 u Rači. Utakmica vanrednog, 9. kola zakazana je za 19 časova u Osnovnoj školi „Karađorđe“.\n\nNakon gostovanja u Rači, plavo-beli se vraćaju pred svoju publiku, gde će u nedelju, 6. decembra, od 18 časova u hali Doguš ugostiti ekipu Napredak Junior iz Kruševca.\n\nNovi Pazar sada ima skor od pet pobeda i tri poraza, a večerašnje izdanje predstavlja odličnu uvertiru za nastavak prvenstva.\n\nBravo, plavo-beli! Idemo dalje!",
@@ -137,6 +153,7 @@
   },
   {
     "title": "OSAM SLOBODNIH BACANJA ZA PET SEKUNDI – UTAKMICA U REŽIJI JEDNOG ČOVEKA!",
+    "card_title": "Osam slobodnih bacanja za pet sekundi: utakmica u režiji jednog čoveka",
     "date": "2026-12-03",
     "category": "Izveštaj",
     "summary": "Zekas 75 – OKK Novi Pazar 93:85 (posle produžetka)",
@@ -146,6 +163,7 @@
   },
   {
     "title": "🔥 DOMINACIJA U DOGUŠU! NOVI PAZAR POBEDIO NAPREDAK – PLUS 36 ZA ŠESTU POBEDU!",
+    "card_title": "Dominacija u Dogušu: plus 36 protiv Napretka za šestu pobedu",
     "date": "2026-12-07",
     "category": "Izveštaj",
     "body": "OKK Novi Pazar 93:57 Napredak Junior\n\nKošarkaši OKK Novi Pazar ostvarili su ubedljivu pobedu u 10. kolu Prve regionalne lige Zapad, savladavši Napredak Junior sa čak 36 poena razlike!\n\nPlavo-beli su pred domaćom publikom prikazali odličnu partiju i stigli do šeste prvenstvene pobede.\n\nNajefikasniji je bio Željko Milić sa 23 poena, a pratili su ga Enis Đulović sa 14 i kapiten Asmir Numanović sa 13 poena.\n\nStrelci: Milić 23, Đulović 14, Numanović 13, Džejlan Muratović 10, Brunčević 10, Salihović 8, Rankić 5, Islamović 5 i Biševac 5.\n\nNovi Pazar sada ima skor 6–4, a prema trenutnom obračunu zauzima peto mesto na tabeli.\n\n🔜 Naredni izazov: Gostovanje ekipi Babajića iz Ljiga, u nedelju, 13. decembra od 16 časova.\n\nIDEMO DALJE, PLAVO-BELI! 💙🤍",
@@ -154,6 +172,7 @@
   },
   {
     "title": "Petorica dvocifrenih u Dogušu – Novi Pazar savladao Planu 89:78",
+    "card_title": "Petorica dvocifrenih u Dogušu, Novi Pazar savladao Planu 89:78",
     "date": "2026-12-21",
     "category": "Izveštaj",
     "summary": "Svih devet košarkaša Novog Pazara upisalo se u strelce u sedmoj prvenstvenoj pobedi. Do kraja polusezone plavo-bele čekaju gostovanja Miksu i Babajiću.",
