@@ -66,12 +66,18 @@
     const d = $('prenos');
     if (d) { d.classList.toggle('live', uzivo); d.textContent = uzivo ? 'Gledaj uživo' : 'Gledaj prenos'; }
   }
-  function prikaziNarednu(g, dvorana) {
+  // Grb kluba iz data/grbovi.json; bez grba se prikazuju prva dva slova.
+  const grbovi = json('grbovi').catch(() => ({}));
+  const grb = (sve, ime) => {
+    const k = Object.keys(sve).find(n => klub(ime) ? klub(n) : n.toLowerCase() === String(ime || '').trim().toLowerCase());
+    return `<span class="grb">${k ? `<img src="${esc(putanja(sve[k]))}" alt="Grb ${esc(ime)}">` : esc(String(ime || '').slice(0, 2).toUpperCase())}</span>`;
+  };
+  function prikaziNarednu(g, dvorana, sve) {
     clearInterval(sat);
     $('nx').hidden = !g;
     if (!g) return;
     const kuci = klub(g.domacin), mesto = dvorana || (kuci ? 'kod kuće' : 'gostovanje');
-    $('nx').innerHTML = `<div><small>Naredna utakmica, ${esc(g.kolo)}. kolo</small><p class="m">${esc(g.domacin)} – ${esc(g.gost)}</p><small>${dan(g.datum)}, ${dugDatum(g.datum)}${imaVreme(g.vreme) ? ' u ' + g.vreme : ', termin uskoro'}, ${esc(mesto)}</small></div><div class="cd" id="cd"></div><a class="bt" id="prenos" href="uzivo.html">Gledaj prenos</a>`;
+    $('nx').innerHTML = `<div class="par">${grb(sve, g.domacin)}<div><small>Naredna utakmica, ${esc(g.kolo)}. kolo</small><p class="m">${esc(g.domacin)} – ${esc(g.gost)}</p><small>${dan(g.datum)}, ${dugDatum(g.datum)}${imaVreme(g.vreme) ? ' u ' + g.vreme : ', termin uskoro'}, ${esc(mesto)}</small></div>${grb(sve, g.gost)}</div><div class="cd" id="cd"></div><a class="bt" id="prenos" href="uzivo.html">Gledaj prenos</a>`;
     dugmePrenos();
     const t = pocetak(g);
     const kucaj = () => {
@@ -100,7 +106,7 @@
       const nase = rez.utakmice.filter(g => klub(g.domacin) || klub(g.gost)).sort(redosled);
       const gotove = nase.filter(rezultatIma), sledece = nase.filter(g => g.status !== 'zavrsena' && g.datum >= danas());
       naredna = sledece[0] || null;
-      prikaziNarednu(naredna, naredna && rucne.find(m => m.date === naredna.datum)?.venue);
+      prikaziNarednu(naredna, naredna && rucne.find(m => m.date === naredna.datum)?.venue, await grbovi);
       $('gm').innerHTML = [...sledece.slice(0, 2), ...gotove.slice().reverse()].map(kartica).join('');
       brojke(gotove);
       potpis = p;

@@ -73,3 +73,7 @@ nav a[aria-current]{background:var(--p)}nav>a.x img{width:42px}@media(max-width:
 .group strong.m{font-size:20px;margin-bottom:6px}
 .thumb img{color:transparent}
 @media(max-width:600px){.table-scroll table{min-width:0}.table-scroll :is(td,th):is(:nth-child(6),:nth-child(7)){display:none}.table-scroll :is(td,th){padding-inline:5px}}
+/* grbovi u odbrojavanju */
+.par{display:flex;align-items:center;gap:clamp(12px,1.8vw,24px)}.par>div{text-align:center}.grb{flex:none;width:clamp(64px,7vw,88px);aspect-ratio:1;border-radius:50%;background:#fff;color:var(--n);display:grid;place-items:center;overflow:hidden;font-weight:800;font-size:24px}.grb img{width:74%;height:74%;object-fit:contain}
+@media(max-width:860px){.nx{grid-template-columns:minmax(0,1fr)}.par{justify-content:space-between}.nx .cd{justify-content:center;gap:34px}}
+@media(max-width:560px){.par{flex-wrap:wrap;justify-content:center;gap:14px 30px}.par>div{order:3;flex:1 0 100%}.grb{width:76px}}

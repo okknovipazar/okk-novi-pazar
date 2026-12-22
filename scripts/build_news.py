@@ -123,7 +123,7 @@ def main():
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
-<link rel="icon" href="../../assets/logo.png"><link rel="stylesheet" href="../../assets/novi.css?v=1">
+<link rel="icon" href="../../assets/logo.png"><link rel="stylesheet" href="../../assets/novi.css?v=2">
 </head>
 <body>
 {NAV}
@@ -135,7 +135,7 @@ def main():
 <div class="row"><a class="bt b" href="../../#vesti">Sve vesti</a><button class="bt p" id="podeli" type="button">Podeli vest</button></div>
 </main>
 {FOOT}
-<script src="../../assets/novi.js?v=2" defer></script>
+<script src="../../assets/novi.js?v=3" defer></script>
 </body>
 </html>"""
 
