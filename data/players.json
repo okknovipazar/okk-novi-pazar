@@ -86,6 +86,8 @@
   {
     "name": "Salahudin Biševac",
     "number": "16",
-    "position": "Plej"
+    "position": "Plej",
+    "image": "/assets/players/salahudin-bisevac-card.webp",
+    "image_full": "/assets/players/salahudin-bisevac-full.webp"
   }
 ]
