@@ -748,9 +748,9 @@
       "vreme": "20:00",
       "domacin": "Smederevo 1953",
       "gost": "Požarevac",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 72,
+      "poeni_gost": 108,
+      "status": "zavrsena"
     },
     {
       "kolo": 11,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-21T19:55:12.905832+00:00"
+  "azurirano": "2026-12-23T23:27:20.843404+00:00"
 }
