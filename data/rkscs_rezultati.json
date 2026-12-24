@@ -848,9 +848,9 @@
       "vreme": "19:30",
       "domacin": "Zekas 75",
       "gost": "Paraćin",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 101,
+      "poeni_gost": 82,
+      "status": "zavrsena"
     },
     {
       "kolo": 13,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-23T23:27:20.843404+00:00"
+  "azurirano": "2026-12-24T23:44:21.031912+00:00"
 }
