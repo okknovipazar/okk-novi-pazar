@@ -858,9 +858,9 @@
       "vreme": "18:00",
       "domacin": "Babajić",
       "gost": "Šabac",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 56,
+      "poeni_gost": 65,
+      "status": "zavrsena"
     },
     {
       "kolo": 13,
@@ -868,9 +868,9 @@
       "vreme": "18:30",
       "domacin": "Železničar",
       "gost": "Prva Petoletka",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 101,
+      "poeni_gost": 86,
+      "status": "zavrsena"
     },
     {
       "kolo": 13,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-24T23:44:21.031912+00:00"
+  "azurirano": "2026-12-25T20:48:32.583620+00:00"
 }
