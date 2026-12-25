@@ -14,6 +14,16 @@
     },
     {
       "pozicija": 2,
+      "tim": "Zekas 75",
+      "odigrano": 13,
+      "pobede": 9,
+      "porazi": 4,
+      "kosevi": "1120 : 1030",
+      "razlika": 90,
+      "bodovi": 22
+    },
+    {
+      "pozicija": 3,
       "tim": "Železničar",
       "odigrano": 12,
       "pobede": 9,
@@ -23,23 +33,13 @@
       "bodovi": 21
     },
     {
-      "pozicija": 3,
+      "pozicija": 4,
       "tim": "Svilajnac",
       "odigrano": 12,
       "pobede": 8,
       "porazi": 4,
       "kosevi": "896 : 899",
       "razlika": -3,
-      "bodovi": 20
-    },
-    {
-      "pozicija": 4,
-      "tim": "Zekas 75",
-      "odigrano": 12,
-      "pobede": 8,
-      "porazi": 4,
-      "kosevi": "1019 : 948",
-      "razlika": 71,
       "bodovi": 20
     },
     {
@@ -74,22 +74,22 @@
     },
     {
       "pozicija": 8,
+      "tim": "Paraćin",
+      "odigrano": 13,
+      "pobede": 6,
+      "porazi": 7,
+      "kosevi": "1034 : 1049",
+      "razlika": -15,
+      "bodovi": 19
+    },
+    {
+      "pozicija": 9,
       "tim": "Novi Pazar",
       "odigrano": 11,
       "pobede": 7,
       "porazi": 4,
       "kosevi": "950 : 882",
       "razlika": 68,
-      "bodovi": 18
-    },
-    {
-      "pozicija": 9,
-      "tim": "Paraćin",
-      "odigrano": 12,
-      "pobede": 6,
-      "porazi": 6,
-      "kosevi": "952 : 948",
-      "razlika": 4,
       "bodovi": 18
     },
     {
@@ -143,5 +143,5 @@
       "bodovi": 11
     }
   ],
-  "azurirano": "2026-12-24T00:14:31.509617+00:00"
+  "azurirano": "2026-12-25T00:09:20.365486+00:00"
 }
