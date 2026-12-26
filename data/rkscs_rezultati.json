@@ -908,9 +908,9 @@
       "vreme": "20:00",
       "domacin": "Plana",
       "gost": "Polet",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 106,
+      "poeni_gost": 87,
+      "status": "zavrsena"
     },
     {
       "kolo": 14,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-26T20:20:09.086563+00:00"
+  "azurirano": "2026-12-26T23:57:37.213858+00:00"
 }
