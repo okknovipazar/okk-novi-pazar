@@ -888,9 +888,9 @@
       "vreme": "16:00",
       "domacin": "Smederevo 1953",
       "gost": "Svilajnac",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 95,
+      "poeni_gost": 80,
+      "status": "zavrsena"
     },
     {
       "kolo": 13,
@@ -898,9 +898,9 @@
       "vreme": "19:30",
       "domacin": "Napredak Junior",
       "gost": "Požarevac",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 77,
+      "poeni_gost": 103,
+      "status": "zavrsena"
     },
     {
       "kolo": 13,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-26T01:38:28.311917+00:00"
+  "azurirano": "2026-12-26T20:20:09.086563+00:00"
 }
