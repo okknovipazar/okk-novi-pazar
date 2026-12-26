@@ -7,6 +7,16 @@
   ],
   "videos": [
     {
+      "id": "GaynTwUQDHc",
+      "title": "1MRL Zapad Miks - Novi Pazar",
+      "date": "2026-12-24",
+      "published_at": "2026-12-24T23:01:25Z",
+      "duration_seconds": 10225,
+      "youtube_url": "https://www.youtube.com/watch?v=GaynTwUQDHc",
+      "thumbnail_url": "https://i.ytimg.com/vi/GaynTwUQDHc/hqdefault.jpg",
+      "source": "DIGITAL Score TV"
+    },
+    {
       "id": "LZz9hmscx80",
       "title": "12. kolo OKK \"Novi Pazar\" - KK \"Plana\" 89:78",
       "date": "2026-12-22",
@@ -206,5 +216,5 @@
       "source": "RKS Centralna Srbija"
     }
   ],
-  "updated_at": "2026-12-22T16:50:41.452358+00:00"
+  "updated_at": "2026-12-26T00:03:46.537987+00:00"
 }
