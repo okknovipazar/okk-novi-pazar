@@ -44,6 +44,16 @@
     },
     {
       "pozicija": 5,
+      "tim": "Svilajnac",
+      "odigrano": 13,
+      "pobede": 8,
+      "porazi": 5,
+      "kosevi": "976 : 994",
+      "razlika": -18,
+      "bodovi": 21
+    },
+    {
+      "pozicija": 6,
       "tim": "Miks",
       "odigrano": 13,
       "pobede": 8,
@@ -53,23 +63,13 @@
       "bodovi": 21
     },
     {
-      "pozicija": 6,
+      "pozicija": 7,
       "tim": "Novi Pazar",
       "odigrano": 12,
       "pobede": 8,
       "porazi": 4,
       "kosevi": "1038 : 959",
       "razlika": 79,
-      "bodovi": 20
-    },
-    {
-      "pozicija": 7,
-      "tim": "Svilajnac",
-      "odigrano": 12,
-      "pobede": 8,
-      "porazi": 4,
-      "kosevi": "896 : 899",
-      "razlika": -3,
       "bodovi": 20
     },
     {
@@ -94,6 +94,16 @@
     },
     {
       "pozicija": 10,
+      "tim": "Smederevo 1953",
+      "odigrano": 13,
+      "pobede": 4,
+      "porazi": 9,
+      "kosevi": "1011 : 1100",
+      "razlika": -89,
+      "bodovi": 17
+    },
+    {
+      "pozicija": 11,
       "tim": "Polet",
       "odigrano": 11,
       "pobede": 4,
@@ -103,23 +113,13 @@
       "bodovi": 15
     },
     {
-      "pozicija": 11,
+      "pozicija": 12,
       "tim": "Plana",
       "odigrano": 12,
       "pobede": 3,
       "porazi": 9,
       "kosevi": "893 : 957",
       "razlika": -64,
-      "bodovi": 15
-    },
-    {
-      "pozicija": 12,
-      "tim": "Smederevo 1953",
-      "odigrano": 12,
-      "pobede": 3,
-      "porazi": 9,
-      "kosevi": "916 : 1020",
-      "razlika": -104,
       "bodovi": 15
     },
     {
@@ -143,5 +143,5 @@
       "bodovi": 11
     }
   ],
-  "azurirano": "2026-12-25T23:55:37.173653+00:00"
+  "azurirano": "2026-12-26T18:01:38.353195+00:00"
 }
