@@ -4,6 +4,16 @@
   "tabela": [
     {
       "pozicija": 1,
+      "tim": "Požarevac",
+      "odigrano": 13,
+      "pobede": 11,
+      "porazi": 2,
+      "kosevi": "1113 : 945",
+      "razlika": 168,
+      "bodovi": 24
+    },
+    {
+      "pozicija": 2,
       "tim": "Železničar",
       "odigrano": 13,
       "pobede": 10,
@@ -11,16 +21,6 @@
       "kosevi": "1203 : 1042",
       "razlika": 161,
       "bodovi": 23
-    },
-    {
-      "pozicija": 2,
-      "tim": "Požarevac",
-      "odigrano": 12,
-      "pobede": 10,
-      "porazi": 2,
-      "kosevi": "1010 : 868",
-      "razlika": 142,
-      "bodovi": 22
     },
     {
       "pozicija": 3,
@@ -94,6 +94,16 @@
     },
     {
       "pozicija": 10,
+      "tim": "Plana",
+      "odigrano": 13,
+      "pobede": 4,
+      "porazi": 9,
+      "kosevi": "999 : 1044",
+      "razlika": -45,
+      "bodovi": 17
+    },
+    {
+      "pozicija": 11,
       "tim": "Smederevo 1953",
       "odigrano": 13,
       "pobede": 4,
@@ -103,24 +113,14 @@
       "bodovi": 17
     },
     {
-      "pozicija": 11,
-      "tim": "Polet",
-      "odigrano": 11,
-      "pobede": 4,
-      "porazi": 7,
-      "kosevi": "879 : 891",
-      "razlika": -12,
-      "bodovi": 15
-    },
-    {
       "pozicija": 12,
-      "tim": "Plana",
+      "tim": "Polet",
       "odigrano": 12,
-      "pobede": 3,
-      "porazi": 9,
-      "kosevi": "893 : 957",
-      "razlika": -64,
-      "bodovi": 15
+      "pobede": 4,
+      "porazi": 8,
+      "kosevi": "966 : 997",
+      "razlika": -31,
+      "bodovi": 16
     },
     {
       "pozicija": 13,
@@ -135,13 +135,13 @@
     {
       "pozicija": 14,
       "tim": "Napredak Junior",
-      "odigrano": 11,
+      "odigrano": 12,
       "pobede": 0,
-      "porazi": 11,
-      "kosevi": "724 : 913",
-      "razlika": -189,
-      "bodovi": 11
+      "porazi": 12,
+      "kosevi": "801 : 1016",
+      "razlika": -215,
+      "bodovi": 12
     }
   ],
-  "azurirano": "2026-12-26T18:01:38.353195+00:00"
+  "azurirano": "2026-12-26T21:43:18.581843+00:00"
 }
