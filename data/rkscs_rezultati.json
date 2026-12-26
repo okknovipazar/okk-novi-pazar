@@ -878,9 +878,9 @@
       "vreme": "20:15",
       "domacin": "Miks",
       "gost": "Novi Pazar",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 77,
+      "poeni_gost": 88,
+      "status": "zavrsena"
     },
     {
       "kolo": 13,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-25T20:48:32.583620+00:00"
+  "azurirano": "2026-12-26T01:38:28.311917+00:00"
 }
