@@ -758,9 +758,9 @@
       "vreme": "16:00",
       "domacin": "Babajić",
       "gost": "Novi Pazar",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 75,
+      "poeni_gost": 79,
+      "status": "zavrsena"
     },
     {
       "kolo": 11,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-26T23:57:37.213858+00:00"
+  "azurirano": "2026-12-27T19:04:44.784171+00:00"
 }
