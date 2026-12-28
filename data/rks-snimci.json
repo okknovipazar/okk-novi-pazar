@@ -7,6 +7,26 @@
   ],
   "videos": [
     {
+      "id": "dvsOJxxTgbA",
+      "title": "11. kolo KK \"Babajić\" - OKK \"Novi Pazar\" 75:79",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28T09:44:53Z",
+      "duration_seconds": 7316,
+      "youtube_url": "https://www.youtube.com/watch?v=dvsOJxxTgbA",
+      "thumbnail_url": "https://i.ytimg.com/vi/dvsOJxxTgbA/hqdefault.jpg",
+      "source": "RKS Centralna Srbija"
+    },
+    {
+      "id": "8mWEFNv72DE",
+      "title": "13. kolo KK \"Miks\" - OKK \"Novi Pazar\" 77:88",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28T09:31:22Z",
+      "duration_seconds": 8072,
+      "youtube_url": "https://www.youtube.com/watch?v=8mWEFNv72DE",
+      "thumbnail_url": "https://i.ytimg.com/vi/8mWEFNv72DE/hqdefault.jpg",
+      "source": "RKS Centralna Srbija"
+    },
+    {
       "id": "ehbLIpZO3D4",
       "title": "1 MRL Zapad Miks - Novi Pazar",
       "date": "2026-12-28",
@@ -226,5 +246,5 @@
       "source": "RKS Centralna Srbija"
     }
   ],
-  "updated_at": "2026-12-28T08:12:33.107404+00:00"
+  "updated_at": "2026-12-28T19:07:07.774399+00:00"
 }
