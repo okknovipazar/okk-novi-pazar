@@ -7,6 +7,16 @@
   ],
   "videos": [
     {
+      "id": "ehbLIpZO3D4",
+      "title": "1 MRL Zapad Miks - Novi Pazar",
+      "date": "2026-12-26",
+      "published_at": "2026-12-26T23:01:39Z",
+      "duration_seconds": 11720,
+      "youtube_url": "https://www.youtube.com/watch?v=ehbLIpZO3D4",
+      "thumbnail_url": "https://i.ytimg.com/vi/ehbLIpZO3D4/hqdefault.jpg",
+      "source": "DIGITAL Score TV"
+    },
+    {
       "id": "GaynTwUQDHc",
       "title": "1MRL Zapad Miks - Novi Pazar",
       "date": "2026-12-26",
@@ -216,5 +226,5 @@
       "source": "RKS Centralna Srbija"
     }
   ],
-  "updated_at": "2026-12-26T13:11:48.971764+00:00"
+  "updated_at": "2026-12-28T01:11:26.070874+00:00"
 }
