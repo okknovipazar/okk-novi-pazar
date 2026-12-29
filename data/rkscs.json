@@ -94,6 +94,16 @@
     },
     {
       "pozicija": 10,
+      "tim": "Polet",
+      "odigrano": 13,
+      "pobede": 5,
+      "porazi": 8,
+      "kosevi": "1077 : 1055",
+      "razlika": 22,
+      "bodovi": 18
+    },
+    {
+      "pozicija": 11,
       "tim": "Plana",
       "odigrano": 13,
       "pobede": 4,
@@ -103,7 +113,7 @@
       "bodovi": 17
     },
     {
-      "pozicija": 11,
+      "pozicija": 12,
       "tim": "Smederevo 1953",
       "odigrano": 13,
       "pobede": 4,
@@ -111,16 +121,6 @@
       "kosevi": "1011 : 1100",
       "razlika": -89,
       "bodovi": 17
-    },
-    {
-      "pozicija": 12,
-      "tim": "Polet",
-      "odigrano": 12,
-      "pobede": 4,
-      "porazi": 8,
-      "kosevi": "966 : 997",
-      "razlika": -31,
-      "bodovi": 16
     },
     {
       "pozicija": 13,
@@ -135,13 +135,13 @@
     {
       "pozicija": 14,
       "tim": "Napredak Junior",
-      "odigrano": 12,
+      "odigrano": 13,
       "pobede": 0,
-      "porazi": 12,
-      "kosevi": "801 : 1016",
-      "razlika": -215,
-      "bodovi": 12
+      "porazi": 13,
+      "kosevi": "859 : 1127",
+      "razlika": -268,
+      "bodovi": 13
     }
   ],
-  "azurirano": "2026-12-27T20:37:24.524763+00:00"
+  "azurirano": "2026-12-29T18:46:35.323207+00:00"
 }
