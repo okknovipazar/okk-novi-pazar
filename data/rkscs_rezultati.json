@@ -768,9 +768,9 @@
       "vreme": "15:30",
       "domacin": "Napredak Junior",
       "gost": "Polet",
-      "poeni_domacin": null,
-      "poeni_gost": null,
-      "status": "zakazana"
+      "poeni_domacin": 58,
+      "poeni_gost": 111,
+      "status": "zavrsena"
     },
     {
       "kolo": 12,
@@ -1823,5 +1823,5 @@
       "status": "zakazana"
     }
   ],
-  "azurirano": "2026-12-27T19:04:44.784171+00:00"
+  "azurirano": "2026-12-29T21:29:15.734251+00:00"
 }
