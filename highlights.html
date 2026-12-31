@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071331">
+  <meta name="description" content="Najbolji koševi OKK Novi Pazar iz prve polusezone 2026/27, jedan za drugim.">
+  <meta name="robots" content="noindex">
+  <title>Najbolji koševi | OKK Novi Pazar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="assets/novi.css?v=2">
+<style>
+.hl{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:22px;align-items:start}
+.ek{background:var(--n);color:#fff;border-radius:28px;overflow:hidden}
+.sl{position:relative;aspect-ratio:16/9;background:#000}.sl iframe,.sl #yt{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pocni{position:absolute;inset:0;display:grid;place-items:center;border:0;background:#071331 center/cover;color:#fff}
+.pocni span{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:99px;background:#fff;color:var(--n);font-weight:800;font-size:18px}
+.op{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:center;padding:20px 24px 22px}.op small{color:#c4d0ee}.op h2{font-size:clamp(21px,2.4vw,32px);font-stretch:112%;margin:3px 0 4px}.op b{font-size:clamp(30px,3.6vw,50px);line-height:1;font-weight:900;font-stretch:115%;font-variant-numeric:tabular-nums}
+.km{display:flex;align-items:center;gap:10px;padding:0 24px 22px}.km button{min-height:44px;padding:0 20px;border:0;border-radius:99px;background:#ffffff1f;color:#fff;font-weight:700}.km button:hover{background:#fff;color:var(--n)}.km span{margin-left:auto;color:#c4d0ee;font-variant-numeric:tabular-nums}
+.li{list-style:none;margin:0;padding:0;display:grid;gap:8px;max-height:640px;overflow:auto}.li button{width:100%;border:0;border-radius:18px;background:var(--p);padding:13px 16px;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center}.li strong{line-height:1.25}.li small{grid-column:1}.li b{grid-column:2;grid-row:1/3;font-size:20px;font-weight:800;font-variant-numeric:tabular-nums}.li button:hover{background:#dce5f8}.li [aria-current=true]{background:var(--b);color:#fff}.li [aria-current=true] small{color:#dbe6ff}
+.gr{padding:14px 24px;background:#ffffff14;color:#fff}.gr a{text-decoration:underline}
+@media(max-width:900px){.hl{grid-template-columns:minmax(0,1fr)}.li{max-height:none}}
+@media(max-width:480px){.op{padding:16px 18px}.km{padding:0 18px 18px}.km button{padding:0 15px}}
+</style>
+</head>
+<body class="u">
+<nav aria-label="Glavni meni"><a href="./" class="x" aria-label="Početna"><img src="assets/logo.png" alt="" width="42" height="42"></a><div class="sn"><a href="./">Početna</a><a class=x href="./#vesti">Vesti</a><a href="snimci.html" aria-current=page>Video</a><a href="tabela.html">Tabela</a><a class=x href="rezultati.html">Rezultati</a><a href="./#tim">Tim</a><a class=x href="mladje-selekcije.html">Mlađe selekcije</a></div><a class="lv" href="uzivo.html">Uživo</a></nav>
+  <section class="hero"><div class="container"><div class="eyebrow" id="sez">Prva polusezona 2026/27</div><h1>Najbolji koševi</h1><p>Naši koševi iz prve polusezone, jedan za drugim. Pusti jednom, dalje ide samo.</p></div></section>
+  <main class="container main">
+    <div class="hl">
+      <div class="ek">
+        <div class="sl"><div id="yt"></div><button class="pocni" id="pocni" type="button"><span>▶ Pusti sve koševe</span></button></div>
+        <div class="gr" id="gr" role="alert" hidden></div>
+        <div class="op" aria-live="polite"><div><small id="kad"></small><h2 id="ops"></h2><small id="utk"></small></div><b id="rez"></b></div>
+        <div class="km"><button type="button" id="pre">← Prethodni</button><button type="button" id="sle">Sledeći →</button><span id="br"></span></div>
+      </div>
+      <ol class="li" id="li"></ol>
+    </div>
+    <p class="note" id="izv">Snimci se puštaju direktno sa YouTube-a i ostaju kod svog izdavača.</p>
+  </main>
+  <footer class="w" id="kontakt"><img src="assets/logo.png" alt="Grb OKK Novi Pazar" width="110" height="110"><div><p class="slogan" data-s="hero_title">Nikad nećeš biti sam!</p><p data-s="partner_text">Podržite košarku u Novom Pazaru. Za saradnju, sponzorstva i partnerstva kontaktirajte klub.</p><a class="bt" data-mail href="mailto:okknovipazar2018@gmail.com?subject=Saradnja%20sa%20OKK%20Novi%20Pazar">Postani partner kluba</a></div><div><h3>Kontakt</h3><a data-mail data-t href="mailto:okknovipazar2018@gmail.com">okknovipazar2018@gmail.com</a><a data-tel href="tel:+38163662082">063 / 662 082</a></div><div><h3>Prati klub</h3><a data-u="instagram" href="https://www.instagram.com/okknovipazar_official/">Instagram</a><a data-u="facebook" href="https://www.facebook.com/novipazar.okk">Facebook</a><a href="https://akademija.okknovipazar.rs/">Aplikacija Mlađe selekcije</a><a href="https://kss.rs/" target="_blank" rel="noopener">Košarkaški savez Srbije</a><a href="https://playerbase.dscore.live/public/players" target="_blank" rel="noopener">Registar igrača KSS</a></div><div class="kraj"><span>© <span id="god">2026</span> OKK Novi Pazar. Podaci o takmičenju: RKSCS</span><a href="https://app.pagescms.org">Uređivanje sajta</a></div></footer>
+  <script>
+  (async()=>{
+    'use strict';
+    const $=id=>document.getElementById(id);
+    let lista=[],t=0,plejer=null,spreman=false,cekaj=false,prelaz=0;
+    try{
+      const r=await fetch('data/highlights.json?t='+Date.now(),{cache:'no-store'});
+      if(!r.ok)throw 0;
+      lista=(await r.json()).isecci.filter(x=>/^[A-Za-z0-9_-]{11}$/.test(x.video||'')&&x.od>=0&&x.do>x.od);
+    }catch(e){}
+    if(!lista.length){$('pocni').disabled=true;$('pocni').textContent='Koševi trenutno nisu dostupni.';return}
+
+    const dugmad=lista.map((x,n)=>{
+      const li=document.createElement('li'),b=document.createElement('button');b.type='button';
+      const s=document.createElement('strong'),m=document.createElement('small'),z=document.createElement('b');
+      s.textContent=x.opis;m.textContent=x.kolo+'. kolo, '+x.utakmica;z.textContent=x.rezultat;
+      b.append(s,m,z);b.addEventListener('click',()=>pusti(n));li.append(b);$('li').append(li);return b;
+    });
+    $('izv').textContent='Snimci se puštaju direktno sa YouTube-a i ostaju kod svog izdavača: '+[...new Set(lista.map(x=>x.izvor).filter(Boolean))].join(', ')+'.';
+
+    function prikazi(n){
+      t=n;const x=lista[n];
+      $('kad').textContent=x.kolo+'. kolo · '+x.kada;$('ops').textContent=x.opis;$('utk').textContent=x.utakmica;$('rez').textContent=x.rezultat;$('br').textContent=(n+1)+' / '+lista.length;
+      dugmad.forEach((b,k)=>b.setAttribute('aria-current',k===n));
+      if(!plejer)$('pocni').style.backgroundImage='linear-gradient(#07133180,#07133180),url(https://i.ytimg.com/vi/'+x.video+'/hqdefault.jpg)';
+    }
+    function ucitaj(){
+      const x=lista[t];prelaz=0;$('gr').hidden=true;
+      plejer.loadVideoById({videoId:x.video,startSeconds:x.od,endSeconds:x.do});
+    }
+    function pusti(n){
+      prikazi(n);$('pocni').hidden=true;
+      if(spreman)return ucitaj();
+      if(cekaj)return;cekaj=true;
+      window.onYouTubeIframeAPIReady=()=>{
+        plejer=new YT.Player('yt',{host:'https://www.youtube-nocookie.com',playerVars:{rel:0,playsinline:1,iv_load_policy:3},events:{
+          onReady:()=>{spreman=true;ucitaj()},
+          onStateChange:e=>{if(e.data===YT.PlayerState.ENDED)dalje()},
+          onError:greska}});
+      };
+      const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=greska;document.head.append(s);
+    }
+    // Kraj isečka stiže i kao događaj i kroz proveru vremena, pa se prelazi samo jednom.
+    function dalje(){if(prelaz)return;prelaz=1;if(t+1<lista.length)pusti(t+1);else{plejer.pauseVideo();$('pocni').hidden=false;$('pocni').firstElementChild.textContent='↻ Pusti ponovo';prikazi(0)}}
+    function greska(){
+      const x=lista[t],a=document.createElement('a');a.href='https://www.youtube.com/watch?v='+x.video+'&t='+x.od+'s';a.target='_blank';a.rel='noopener noreferrer';a.textContent='Pogledaj ga na YouTube-u';
+      $('gr').replaceChildren('Ovaj snimak ne može da se pusti ovde. ',a);$('gr').hidden=false;
+    }
+    setInterval(()=>{if(spreman&&!prelaz&&plejer.getPlayerState&&plejer.getPlayerState()===1){const c=plejer.getCurrentTime();if(c>=lista[t].do&&c<lista[t].do+3)dalje()}},250);
+    $('pocni').addEventListener('click',()=>pusti(t));
+    $('pre').addEventListener('click',()=>pusti((t-1+lista.length)%lista.length));
+    $('sle').addEventListener('click',()=>pusti((t+1)%lista.length));
+    prikazi(0);
+  })();
+  </script>
+<script src="assets/novi.js?v=3" defer></script>
+</body>
+</html>
